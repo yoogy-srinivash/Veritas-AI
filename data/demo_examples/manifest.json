@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "id": "ex_01_genuine_dgm4",
+      "title": "Authentic News Photo #1",
+      "category": "Genuine",
+      "original_filename": "ex_01_genuine_dgm4.jpg",
+      "thumbnail_filename": "ex_01_genuine_dgm4_thumb.jpg",
+      "caption": "Siya Mnyanda pictured bottom left with his family grew up believing he owed his good fortune to Nelson Mandela",
+      "source_dataset": "DGM4 dev (dgm4_val_999395_orig)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic (orig)",
+        "manipulation_category": "orig",
+        "synthetic_origin": "Real camera photograph"
+      },
+      "attribution": "DGM4 / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_02_genuine_dgm4",
+      "title": "Authentic News Photo #2",
+      "category": "Genuine",
+      "original_filename": "ex_02_genuine_dgm4.jpg",
+      "thumbnail_filename": "ex_02_genuine_dgm4_thumb.jpg",
+      "caption": "Biden on the campaign trail in 1988 His son Beau passed away in May",
+      "source_dataset": "DGM4 dev (dgm4_val_1257239_orig)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic (orig)",
+        "manipulation_category": "orig",
+        "synthetic_origin": "Real camera photograph"
+      },
+      "attribution": "DGM4 / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_03_genuine_dgm4",
+      "title": "Authentic News Photo #3",
+      "category": "Genuine",
+      "original_filename": "ex_03_genuine_dgm4.jpg",
+      "thumbnail_filename": "ex_03_genuine_dgm4_thumb.jpg",
+      "caption": "Texas Gov George W Bush left the Republican presidential candidate watches elections returns with his father former president George HW Bush on Nov 7 2000 in Austin Texas",
+      "source_dataset": "DGM4 dev (dgm4_val_395618_orig)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic (orig)",
+        "manipulation_category": "orig",
+        "synthetic_origin": "Real camera photograph"
+      },
+      "attribution": "DGM4 / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_04_genuine_nc",
+      "title": "Consistent News Caption Pair",
+      "category": "Genuine",
+      "original_filename": "ex_04_genuine_nc.jpg",
+      "thumbnail_filename": "ex_04_genuine_nc_thumb.jpg",
+      "caption": "People attend a prayer vigil at the TD Arena on June 19 2015 in Charleston South Carolina",
+      "source_dataset": "NewsCLIPpings val (nc_val_233688_233688_0)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic / Consistent",
+        "consistency_label": "Match (0)",
+        "synthetic_origin": "Real camera photograph"
+      },
+      "attribution": "NewsCLIPpings / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_05_vis_faceswap",
+      "title": "Face Swap Edit #1",
+      "category": "Manipulated",
+      "original_filename": "ex_05_vis_faceswap.jpg",
+      "thumbnail_filename": "ex_05_vis_faceswap_thumb.jpg",
+      "caption": "The former Australia prop Ben Darwin played under Eddie Jones during the 2003 Rugby World Cup",
+      "source_dataset": "DGM4 dev (dgm4_val_1270900_face_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_swap",
+        "modality": "Visual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_06_vis_faceswap",
+      "title": "Face Swap Edit #2",
+      "category": "Manipulated",
+      "original_filename": "ex_06_vis_faceswap.jpg",
+      "thumbnail_filename": "ex_06_vis_faceswap_thumb.jpg",
+      "caption": "Staging an entrance Judd Apatow on the set of The 40YearOld Virgin in 2005",
+      "source_dataset": "DGM4 dev (dgm4_val_499483_face_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_swap",
+        "modality": "Visual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_07_vis_faceattr",
+      "title": "Facial Attribute Edit #1",
+      "category": "Manipulated",
+      "original_filename": "ex_07_vis_faceattr.jpg",
+      "thumbnail_filename": "ex_07_vis_faceattr_thumb.jpg",
+      "caption": "A resident looks at the damage caused by a tornado in Lancaster",
+      "source_dataset": "DGM4 dev (dgm4_val_642509_face_attribute)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_attribute",
+        "modality": "Visual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_08_vis_faceattr",
+      "title": "Facial Attribute Edit #2",
+      "category": "Manipulated",
+      "original_filename": "ex_08_vis_faceattr.jpg",
+      "thumbnail_filename": "ex_08_vis_faceattr_thumb.jpg",
+      "caption": "Here he goes again Prince Philip at the Chadwell Heath community centre in east London",
+      "source_dataset": "DGM4 dev (dgm4_val_915769_face_attribute)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_attribute",
+        "modality": "Visual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_09_txt_swap",
+      "title": "Altered Caption Entity #1",
+      "category": "Manipulated",
+      "original_filename": "ex_09_txt_swap.jpg",
+      "thumbnail_filename": "ex_09_txt_swap_thumb.jpg",
+      "caption": "Some of the authors spotlit by the British Orange prize Sarah Waters Hilary Mantel Ali Smith Carrie Tiffany and Zadie Smith",
+      "source_dataset": "DGM4 dev (dgm4_val_742844_text_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "text_swap",
+        "modality": "Textual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_010_txt_swap",
+      "title": "Altered Caption Entity #2",
+      "category": "Manipulated",
+      "original_filename": "ex_010_txt_swap.jpg",
+      "thumbnail_filename": "ex_010_txt_swap_thumb.jpg",
+      "caption": "Gutierrez speaking on the eve of the elections gave a dire warning about the consequences for Democrats should Obama not act swiftly and in broad terms on immigration",
+      "source_dataset": "DGM4 dev (dgm4_val_147626_text_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "text_swap",
+        "modality": "Textual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_11_txt_attr",
+      "title": "Caption Sentiment Edit",
+      "category": "Manipulated",
+      "original_filename": "ex_11_txt_attr.jpg",
+      "thumbnail_filename": "ex_11_txt_attr_thumb.jpg",
+      "caption": "John Mason lost the SNP winner of the Glasgow East byelection at the Tollcross Park leisure centre",
+      "source_dataset": "DGM4 dev (dgm4_val_897565_text_attribute)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "text_attribute",
+        "modality": "Textual manipulation"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_12_comb_fs_ts",
+      "title": "Combined Face + Text Swap",
+      "category": "Manipulated",
+      "original_filename": "ex_12_comb_fs_ts.jpg",
+      "thumbnail_filename": "ex_12_comb_fs_ts_thumb.jpg",
+      "caption": "Later in 2004 Spears moved on to backup dancer Kevin Federline",
+      "source_dataset": "DGM4 dev (dgm4_val_1466712_face_swap&text_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_swap&text_swap",
+        "modality": "Combined visual + textual"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_13_comb_fa_ts",
+      "title": "Combined Attribute + Text Edit",
+      "category": "Manipulated",
+      "original_filename": "ex_13_comb_fa_ts.jpg",
+      "thumbnail_filename": "ex_13_comb_fa_ts_thumb.jpg",
+      "caption": "Mulberry which Cara Delevingne has designed a range for has taken on apprentices since 2006",
+      "source_dataset": "DGM4 dev (dgm4_val_325734_face_attribute&text_swap)",
+      "ground_truth": {
+        "overall_manipulation": "Manipulated (1)",
+        "manipulation_category": "face_attribute&text_swap",
+        "modality": "Combined visual + textual"
+      },
+      "attribution": "DGM4 (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_14_ai_honest",
+      "title": "AI Artwork (Honestly Disclosed)",
+      "category": "AI-generated",
+      "original_filename": "ex_14_ai_honest.png",
+      "thumbnail_filename": "ex_14_ai_honest_thumb.jpg",
+      "caption": "An AI-generated digital illustration created for visual demonstration.",
+      "source_dataset": "GenImage val (Midjourney, gena6_val_unseen_Midjourney_1_00130)",
+      "ground_truth": {
+        "image_origin": "AI-generated / Synthetic (1)",
+        "generator": "Midjourney",
+        "context_note": "Honestly disclosed AI-generated image (synthetic origin alone is not deception)"
+      },
+      "attribution": "GenImage dataset (academic research dataset; kept local)."
+    },
+    {
+      "id": "ex_15_ai_deceptive",
+      "title": "AI Image as Breaking News",
+      "category": "AI-generated",
+      "original_filename": "ex_15_ai_deceptive.png",
+      "thumbnail_filename": "ex_15_ai_deceptive_thumb.jpg",
+      "caption": "Breaking news: eyewitness photograph captured at the scene earlier today.",
+      "source_dataset": "GenImage val (Midjourney, gena6_val_unseen_Midjourney_1_00145)",
+      "ground_truth": {
+        "image_origin": "AI-generated / Synthetic (1)",
+        "generator": "Midjourney",
+        "context_note": "AI-generated image presented with a misleading breaking-news claim"
+      },
+      "attribution": "GenImage dataset (academic research dataset; kept local)."
+    },
+    {
+      "id": "ex_16_ai_neutral",
+      "title": "Synthetic Scene (Neutral Caption)",
+      "category": "AI-generated",
+      "original_filename": "ex_16_ai_neutral.png",
+      "thumbnail_filename": "ex_16_ai_neutral_thumb.jpg",
+      "caption": "A digital synthetic image generated by a diffusion model.",
+      "source_dataset": "GenImage val (ADM, gena6_val_seen_ADM_1_00093)",
+      "ground_truth": {
+        "image_origin": "AI-generated / Synthetic (1)",
+        "generator": "ADM",
+        "context_note": "AI-generated image with neutral disclosure caption"
+      },
+      "attribution": "GenImage dataset (academic research dataset; kept local)."
+    },
+    {
+      "id": "ex_17_mismatch",
+      "title": "Out-of-Context Caption #1",
+      "category": "Mismatch",
+      "original_filename": "ex_17_mismatch.jpg",
+      "thumbnail_filename": "ex_17_mismatch_thumb.jpg",
+      "caption": "People attend a prayer vigil at the TD Arena on June 19 2015 in Charleston South Carolina",
+      "source_dataset": "NewsCLIPpings val (nc_val_233688_757909_1)",
+      "ground_truth": {
+        "consistency_label": "Mismatch (1) \u2014 real image paired with unrelated caption",
+        "overall_manipulation": "Authentic image (no pixel/face edit)"
+      },
+      "attribution": "NewsCLIPpings / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_18_mismatch",
+      "title": "Out-of-Context Caption #2",
+      "category": "Mismatch",
+      "original_filename": "ex_18_mismatch.jpg",
+      "thumbnail_filename": "ex_18_mismatch_thumb.jpg",
+      "caption": "President Obama beside Vice President Biden delivers remarks on the shooting deaths of nine people at a church in Charleston SC",
+      "source_dataset": "NewsCLIPpings val (nc_val_323580_757909_1)",
+      "ground_truth": {
+        "consistency_label": "Mismatch (1) \u2014 real image paired with unrelated caption",
+        "overall_manipulation": "Authentic image (no pixel/face edit)"
+      },
+      "attribution": "NewsCLIPpings / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_19_chal_jpeg70",
+      "title": "JPEG-Compressed Authentic Photo",
+      "category": "Challenging",
+      "original_filename": "ex_19_chal_jpeg70.jpg",
+      "thumbnail_filename": "ex_19_chal_jpeg70_thumb.jpg",
+      "caption": "Williams reads Stinky Cheese to a group of children during a special children s program at San Francisco s new main library in April 1996",
+      "source_dataset": "DGM4 dev (dgm4_val_428665_orig, JPEG QF=70)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic (orig) re-saved at JPEG QF=70",
+        "limitation_note": "Tests known HAMMER sensitivity to JPEG recompression artifacts."
+      },
+      "attribution": "DGM4 / VisualNews (non-commercial research dataset; kept local)."
+    },
+    {
+      "id": "ex_20_chal_ambiguous",
+      "title": "Minimal / Ambiguous Caption",
+      "category": "Challenging",
+      "original_filename": "ex_20_chal_ambiguous.jpg",
+      "thumbnail_filename": "ex_20_chal_ambiguous_thumb.jpg",
+      "caption": "News photograph.",
+      "source_dataset": "DGM4 dev (dgm4_val_1181313_orig, minimal caption)",
+      "ground_truth": {
+        "overall_manipulation": "Authentic (orig) with underspecified caption",
+        "limitation_note": "Demonstrates UNCERTAIN / borderline handling on minimal context."
+      },
+      "attribution": "DGM4 / VisualNews (non-commercial research dataset; kept local)."
+    }
+  ]
+}

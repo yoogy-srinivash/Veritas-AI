@@ -1,0 +1,307 @@
+{
+  "modality_ablation_on_val": {
+    "normal_both_modalities": {
+      "n_samples": 2250,
+      "accuracy": 0.6804,
+      "balanced_accuracy": 0.6379,
+      "macro_f1": 0.6392,
+      "precision_macro": 0.6407,
+      "recall_macro": 0.6379,
+      "roc_auc": 0.7165,
+      "pr_auc": 0.8396,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5274,
+          "recall": 0.5072,
+          "f1": 0.5171,
+          "support": 759
+        },
+        "1_manipulated": {
+          "precision": 0.7539,
+          "recall": 0.7686,
+          "f1": 0.7612,
+          "support": 1491
+        }
+      },
+      "confusion_matrix": [
+        [
+          385,
+          374
+        ],
+        [
+          345,
+          1146
+        ]
+      ]
+    },
+    "zeroed_image_text_only_input": {
+      "n_samples": 2250,
+      "accuracy": 0.6609,
+      "balanced_accuracy": 0.4996,
+      "macro_f1": 0.4016,
+      "precision_macro": 0.4812,
+      "recall_macro": 0.4996,
+      "roc_auc": 0.5261,
+      "pr_auc": 0.6797,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.3,
+          "recall": 0.004,
+          "f1": 0.0078,
+          "support": 759
+        },
+        "1_manipulated": {
+          "precision": 0.6625,
+          "recall": 0.9953,
+          "f1": 0.7955,
+          "support": 1491
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          756
+        ],
+        [
+          7,
+          1484
+        ]
+      ]
+    },
+    "zeroed_text_image_only_input": {
+      "n_samples": 2250,
+      "accuracy": 0.6791,
+      "balanced_accuracy": 0.5587,
+      "macro_f1": 0.5385,
+      "precision_macro": 0.6332,
+      "recall_macro": 0.5587,
+      "roc_auc": 0.6809,
+      "pr_auc": 0.8086,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5743,
+          "recall": 0.1884,
+          "f1": 0.2837,
+          "support": 759
+        },
+        "1_manipulated": {
+          "precision": 0.6922,
+          "recall": 0.9289,
+          "f1": 0.7932,
+          "support": 1491
+        }
+      },
+      "confusion_matrix": [
+        [
+          143,
+          616
+        ],
+        [
+          106,
+          1385
+        ]
+      ]
+    },
+    "shuffled_text_pairing_control": {
+      "n_samples": 2250,
+      "accuracy": 0.6604,
+      "balanced_accuracy": 0.5229,
+      "macro_f1": 0.4764,
+      "precision_macro": 0.5789,
+      "recall_macro": 0.5229,
+      "roc_auc": 0.6386,
+      "pr_auc": 0.775,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.4841,
+          "recall": 0.1001,
+          "f1": 0.1659,
+          "support": 759
+        },
+        "1_manipulated": {
+          "precision": 0.6737,
+          "recall": 0.9457,
+          "f1": 0.7868,
+          "support": 1491
+        }
+      },
+      "confusion_matrix": [
+        [
+          76,
+          683
+        ],
+        [
+          81,
+          1410
+        ]
+      ]
+    },
+    "mean_prob_shift_on_shuffled_text": 0.2538
+  },
+  "clip_cosine_similarity_by_dgm4_category": {
+    "face_attribute": 0.2734,
+    "face_attribute&text_attribute": 0.2404,
+    "face_attribute&text_swap": 0.1868,
+    "face_swap": 0.2675,
+    "face_swap&text_attribute": 0.2485,
+    "face_swap&text_swap": 0.179,
+    "orig": 0.2776,
+    "text_attribute": 0.2607,
+    "text_swap": 0.18
+  },
+  "contrasting_pair_summary": {
+    "num_orig_anchors": 12,
+    "mean_m1_prob_orig_pair": 0.3432,
+    "mean_m1_prob_same_img_unrelated_cap": 0.6663,
+    "mean_m1_prob_same_img_textswap_cap": 0.8141,
+    "mean_m1_prob_diff_img_same_cap": 0.6663,
+    "mean_clip_cos_orig": 0.2851,
+    "mean_clip_cos_unrelated": 0.0841
+  },
+  "contrasting_cases": [
+    {
+      "sample_id": "dgm4_val_1086076_orig",
+      "image_path": "DGM4/origin/guardian/0693/270.jpg",
+      "orig_caption": "The Newcastle striker Demba Ba left celebrates his goal against Manchester United with Shola Ameobi at St James Park",
+      "unrelated_caption": "Jamie Whincup celebrates with teammate Craig Lowndes after victory at Pukekohe Stadium on Sunday",
+      "clip_cos_orig": 0.3309,
+      "clip_cos_unrelated": 0.0237,
+      "m1_prob_orig_pair": 0.0646,
+      "m1_prob_same_img_unrelated_cap": 0.8029,
+      "m1_prob_same_img_textswap_cap": 0.8288,
+      "m1_prob_diff_img_same_cap": 0.749
+    },
+    {
+      "sample_id": "dgm4_val_1585370_orig",
+      "image_path": "DGM4/origin/bbc/0341/477.jpg",
+      "orig_caption": "Copts believe the name is chosen by God",
+      "unrelated_caption": "White supremacists are all too frequently declared to be psychotic loners where others are seen as part of organised ideological networks Photo Heiko JungeAP",
+      "clip_cos_orig": 0.2626,
+      "clip_cos_unrelated": 0.1594,
+      "m1_prob_orig_pair": 0.5185,
+      "m1_prob_same_img_unrelated_cap": 0.8428,
+      "m1_prob_same_img_textswap_cap": 0.8597,
+      "m1_prob_diff_img_same_cap": 0.8548
+    },
+    {
+      "sample_id": "dgm4_val_999395_orig",
+      "image_path": "DGM4/origin/guardian/0615/205.jpg",
+      "orig_caption": "Siya Mnyanda pictured bottom left with his family grew up believing he owed his good fortune to Nelson Mandela",
+      "unrelated_caption": "Williams reads Stinky Cheese to a group of children during a special children s program at San Francisco s new main library in April 1996",
+      "clip_cos_orig": 0.3158,
+      "clip_cos_unrelated": 0.1002,
+      "m1_prob_orig_pair": 0.1589,
+      "m1_prob_same_img_unrelated_cap": 0.1252,
+      "m1_prob_same_img_textswap_cap": 0.921,
+      "m1_prob_diff_img_same_cap": 0.8269
+    },
+    {
+      "sample_id": "dgm4_val_1257239_orig",
+      "image_path": "DGM4/origin/guardian/0061/914.jpg",
+      "orig_caption": "Biden on the campaign trail in 1988 His son Beau passed away in May",
+      "unrelated_caption": "In recent days Donald Trump has attacked the Clintons on ethics performance and sexual innuendo",
+      "clip_cos_orig": 0.3266,
+      "clip_cos_unrelated": 0.1575,
+      "m1_prob_orig_pair": 0.1387,
+      "m1_prob_same_img_unrelated_cap": 0.6219,
+      "m1_prob_same_img_textswap_cap": 0.9239,
+      "m1_prob_diff_img_same_cap": 0.1265
+    },
+    {
+      "sample_id": "dgm4_val_395618_orig",
+      "image_path": "DGM4/origin/usa_today/0511/217.jpg",
+      "orig_caption": "Texas Gov George W Bush left the Republican presidential candidate watches elections returns with his father former president George HW Bush on Nov 7 2000 in Austin Texas",
+      "unrelated_caption": "Chris Stein and Debbie Harry photographed by Mike McGregor for the Observer in New York last month",
+      "clip_cos_orig": 0.2603,
+      "clip_cos_unrelated": 0.0422,
+      "m1_prob_orig_pair": 0.5962,
+      "m1_prob_same_img_unrelated_cap": 0.8534,
+      "m1_prob_same_img_textswap_cap": 0.7176,
+      "m1_prob_diff_img_same_cap": 0.8362
+    },
+    {
+      "sample_id": "dgm4_val_359015_orig",
+      "image_path": "DGM4/origin/usa_today/0087/385.jpg",
+      "orig_caption": "People watch election results in Times Square",
+      "unrelated_caption": "Malaysian Borneo where Sabah is located has dozens of different ethnic groups",
+      "clip_cos_orig": 0.2829,
+      "clip_cos_unrelated": 0.0952,
+      "m1_prob_orig_pair": 0.6321,
+      "m1_prob_same_img_unrelated_cap": 0.9582,
+      "m1_prob_same_img_textswap_cap": 0.9599,
+      "m1_prob_diff_img_same_cap": 0.398
+    },
+    {
+      "sample_id": "dgm4_val_704042_orig",
+      "image_path": "DGM4/origin/guardian/0503/218.jpg",
+      "orig_caption": "Jamie Whincup celebrates with teammate Craig Lowndes after victory at Pukekohe Stadium on Sunday",
+      "unrelated_caption": "The Newcastle striker Demba Ba left celebrates his goal against Manchester United with Shola Ameobi at St James Park",
+      "clip_cos_orig": 0.3165,
+      "clip_cos_unrelated": 0.0063,
+      "m1_prob_orig_pair": 0.3763,
+      "m1_prob_same_img_unrelated_cap": 0.749,
+      "m1_prob_same_img_textswap_cap": 0.7596,
+      "m1_prob_diff_img_same_cap": 0.8029
+    },
+    {
+      "sample_id": "dgm4_val_1133257_orig",
+      "image_path": "DGM4/origin/guardian/0748/878.jpg",
+      "orig_caption": "White supremacists are all too frequently declared to be psychotic loners where others are seen as part of organised ideological networks Photo Heiko JungeAP",
+      "unrelated_caption": "Copts believe the name is chosen by God",
+      "clip_cos_orig": 0.1995,
+      "clip_cos_unrelated": 0.1417,
+      "m1_prob_orig_pair": 0.9073,
+      "m1_prob_same_img_unrelated_cap": 0.8548,
+      "m1_prob_same_img_textswap_cap": 0.8499,
+      "m1_prob_diff_img_same_cap": 0.8428
+    },
+    {
+      "sample_id": "dgm4_val_428665_orig",
+      "image_path": "DGM4/origin/usa_today/0617/716.jpg",
+      "orig_caption": "Williams reads Stinky Cheese to a group of children during a special children s program at San Francisco s new main library in April 1996",
+      "unrelated_caption": "Siya Mnyanda pictured bottom left with his family grew up believing he owed his good fortune to Nelson Mandela",
+      "clip_cos_orig": 0.2928,
+      "clip_cos_unrelated": 0.1095,
+      "m1_prob_orig_pair": 0.0877,
+      "m1_prob_same_img_unrelated_cap": 0.8269,
+      "m1_prob_same_img_textswap_cap": 0.8181,
+      "m1_prob_diff_img_same_cap": 0.1252
+    },
+    {
+      "sample_id": "dgm4_val_1181313_orig",
+      "image_path": "DGM4/origin/guardian/0779/814.jpg",
+      "orig_caption": "In recent days Donald Trump has attacked the Clintons on ethics performance and sexual innuendo",
+      "unrelated_caption": "Biden on the campaign trail in 1988 His son Beau passed away in May",
+      "clip_cos_orig": 0.1914,
+      "clip_cos_unrelated": 0.1182,
+      "m1_prob_orig_pair": 0.3636,
+      "m1_prob_same_img_unrelated_cap": 0.1265,
+      "m1_prob_same_img_textswap_cap": 0.3652,
+      "m1_prob_diff_img_same_cap": 0.6219
+    },
+    {
+      "sample_id": "dgm4_val_1248817_orig",
+      "image_path": "DGM4/origin/guardian/0070/239.jpg",
+      "orig_caption": "Chris Stein and Debbie Harry photographed by Mike McGregor for the Observer in New York last month",
+      "unrelated_caption": "Texas Gov George W Bush left the Republican presidential candidate watches elections returns with his father former president George HW Bush on Nov 7 2000 in Austin Texas",
+      "clip_cos_orig": 0.3521,
+      "clip_cos_unrelated": -0.0145,
+      "m1_prob_orig_pair": 0.1186,
+      "m1_prob_same_img_unrelated_cap": 0.8362,
+      "m1_prob_same_img_textswap_cap": 0.8381,
+      "m1_prob_diff_img_same_cap": 0.8534
+    },
+    {
+      "sample_id": "dgm4_val_1671032_orig",
+      "image_path": "DGM4/origin/bbc/0449/585.jpg",
+      "orig_caption": "Malaysian Borneo where Sabah is located has dozens of different ethnic groups",
+      "unrelated_caption": "People watch election results in Times Square",
+      "clip_cos_orig": 0.2895,
+      "clip_cos_unrelated": 0.0694,
+      "m1_prob_orig_pair": 0.1559,
+      "m1_prob_same_img_unrelated_cap": 0.398,
+      "m1_prob_same_img_textswap_cap": 0.9271,
+      "m1_prob_diff_img_same_cap": 0.9582
+    }
+  ]
+}

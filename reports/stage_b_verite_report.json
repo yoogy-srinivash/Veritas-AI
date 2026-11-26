@@ -1,0 +1,20 @@
+{
+  "dataset": "VERITE (Zenodo record 10474450, CC-BY-4.0)",
+  "zip_path": "D:\\VeritasAI\\data\\raw\\verite_meta\\VERITE.zip",
+  "zip_exists": true,
+  "n_rows": 1001,
+  "label_distribution": {
+    "true": 338,
+    "miscaptioned": 338,
+    "out-of-context": 325
+  },
+  "n_image_files_in_zip": 0,
+  "label_semantics": {
+    "true": "Authentic image with accurate caption.",
+    "miscaptioned": "Authentic image paired with a false or misleading caption (semantic/factual distortion, not necessarily pixel manipulation).",
+    "out-of-context": "Authentic image repurposed from an unrelated event/context (similar to NewsCLIPpings mismatch, distinct from DGM4 face/text manipulation)."
+  },
+  "semantic_difference_from_dgm4": "DGM4 focuses on localized multimodal manipulation (face_swap, face_attribute, text_swap, text_attribute). VERITE evaluates real-world out-of-context and miscaptioned news pairs without synthetic face edits, so DGM4-trained HAMMER scores cannot be directly equated to VERITE miscaptioned/out-of-context labels.",
+  "status": "NOT_RUN",
+  "reason": "VERITE.zip contains only metadata CSVs (VERITE.csv, VERITE_articles.csv); VERITE/images/ directory is empty (0 image files). Image binaries are not distributed inside the local archive."
+}

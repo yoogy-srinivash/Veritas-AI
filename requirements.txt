@@ -1,0 +1,26 @@
+# Verified compatible dependencies tested in D:\VeritasAI\.venv (Python 3.12, Windows 11, CUDA 12.4)
+# Local CUDA installation command:
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements.txt
+
+torch>=2.6.0,<2.10.0
+torchvision>=0.21.0,<0.25.0
+transformers>=4.57.0,<5.0.0
+safetensors>=0.8.0,<0.9.0
+huggingface-hub>=0.36.0,<1.0.0
+hf_xet>=1.0.0,<2.0.0
+datasets>=3.6.0,<4.0.0
+
+numpy>=2.2.0,<2.3.0
+pandas>=2.3.0,<2.4.0
+scikit-learn>=1.8.0,<1.9.0
+scipy>=1.17.0,<1.18.0
+pillow>=12.0.0,<13.0.0
+matplotlib>=3.10.0,<3.11.0
+PyYAML>=6.0.1,<7.0.0
+requests>=2.32.0,<3.0.0
+tqdm>=4.70.0,<5.0.0
+regex>=2024.9.11
+pytest>=9.0.0,<10.0.0
+ImageHash>=4.3.2,<5.0.0
+ftfy>=6.3.1,<7.0.0

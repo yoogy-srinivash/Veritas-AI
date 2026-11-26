@@ -1,0 +1,255 @@
+{
+  "val_manifest_sha256": "54d2e124c8d1bc1bfe148f1c2be2ca736b196162c4dd1553890be5d374677f25",
+  "tie_aware_ranking_investigation": {
+    "C0_clip_cosine_dev_thresh": {
+      "overall": {
+        "n_samples": 446,
+        "accuracy": 0.8027,
+        "balanced_accuracy": 0.8027,
+        "macro_f1": 0.8021,
+        "precision_macro": 0.8062,
+        "recall_macro": 0.8027,
+        "roc_auc": 0.8745,
+        "pr_auc": 0.8904,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.7733,
+            "recall": 0.8565,
+            "f1": 0.8128,
+            "support": 223
+          },
+          "1_manipulated": {
+            "precision": 0.8392,
+            "recall": 0.7489,
+            "f1": 0.7915,
+            "support": 223
+          }
+        },
+        "confusion_matrix": [
+          [
+            191,
+            32
+          ],
+          [
+            56,
+            167
+          ]
+        ]
+      },
+      "same_caption_pairwise": {
+        "count": 222,
+        "strict_win_rate": 0.8919,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.8919,
+        "wins": 198,
+        "ties": 0,
+        "losses": 24,
+        "both_correct_rate": 0.6261
+      },
+      "same_image_pairwise": {
+        "count": 104,
+        "strict_win_rate": 0.875,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.875,
+        "wins": 91,
+        "ties": 0,
+        "losses": 13,
+        "both_correct_rate": 0.5865
+      }
+    },
+    "C2_mlp_128_scaled": {
+      "overall": {
+        "n_samples": 446,
+        "accuracy": 0.787,
+        "balanced_accuracy": 0.787,
+        "macro_f1": 0.7864,
+        "precision_macro": 0.7901,
+        "recall_macro": 0.787,
+        "roc_auc": 0.8435,
+        "pr_auc": 0.8543,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.7602,
+            "recall": 0.8386,
+            "f1": 0.7974,
+            "support": 223
+          },
+          "1_manipulated": {
+            "precision": 0.82,
+            "recall": 0.7354,
+            "f1": 0.7754,
+            "support": 223
+          }
+        },
+        "confusion_matrix": [
+          [
+            187,
+            36
+          ],
+          [
+            59,
+            164
+          ]
+        ]
+      },
+      "same_caption_pairwise": {
+        "count": 222,
+        "strict_win_rate": 0.8649,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.8649,
+        "wins": 192,
+        "ties": 0,
+        "losses": 30,
+        "both_correct_rate": 0.6036
+      },
+      "same_image_pairwise": {
+        "count": 104,
+        "strict_win_rate": 0.8558,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.8558,
+        "wins": 89,
+        "ties": 0,
+        "losses": 15,
+        "both_correct_rate": 0.5962
+      }
+    },
+    "Uni_image_only_lr": {
+      "overall": {
+        "n_samples": 446,
+        "accuracy": 0.5067,
+        "balanced_accuracy": 0.5067,
+        "macro_f1": 0.5067,
+        "precision_macro": 0.5067,
+        "recall_macro": 0.5067,
+        "roc_auc": 0.4968,
+        "pr_auc": 0.4926,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.5068,
+            "recall": 0.5022,
+            "f1": 0.5045,
+            "support": 223
+          },
+          "1_manipulated": {
+            "precision": 0.5067,
+            "recall": 0.5112,
+            "f1": 0.5089,
+            "support": 223
+          }
+        },
+        "confusion_matrix": [
+          [
+            112,
+            111
+          ],
+          [
+            109,
+            114
+          ]
+        ]
+      },
+      "same_caption_pairwise": {
+        "count": 222,
+        "strict_win_rate": 0.491,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.491,
+        "wins": 109,
+        "ties": 0,
+        "losses": 113,
+        "both_correct_rate": 0.2117
+      },
+      "same_image_pairwise": {
+        "count": 104,
+        "strict_win_rate": 0.0,
+        "tie_rate": 1.0,
+        "tie_aware_ranking_acc": 0.5,
+        "wins": 0,
+        "ties": 104,
+        "losses": 0,
+        "both_correct_rate": 0.0
+      }
+    },
+    "Uni_text_only_lr": {
+      "overall": {
+        "n_samples": 446,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.4999,
+        "precision_macro": 0.5,
+        "recall_macro": 0.5,
+        "roc_auc": 0.5001,
+        "pr_auc": 0.5005,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.5,
+            "recall": 0.5157,
+            "f1": 0.5077,
+            "support": 223
+          },
+          "1_manipulated": {
+            "precision": 0.5,
+            "recall": 0.4843,
+            "f1": 0.492,
+            "support": 223
+          }
+        },
+        "confusion_matrix": [
+          [
+            115,
+            108
+          ],
+          [
+            115,
+            108
+          ]
+        ]
+      },
+      "same_caption_pairwise": {
+        "count": 222,
+        "strict_win_rate": 0.018,
+        "tie_rate": 0.9775,
+        "tie_aware_ranking_acc": 0.5068,
+        "wins": 4,
+        "ties": 217,
+        "losses": 1,
+        "both_correct_rate": 0.0
+      },
+      "same_image_pairwise": {
+        "count": 104,
+        "strict_win_rate": 0.5096,
+        "tie_rate": 0.0,
+        "tie_aware_ranking_acc": 0.5096,
+        "wins": 53,
+        "ties": 0,
+        "losses": 51,
+        "both_correct_rate": 0.2308
+      }
+    }
+  },
+  "text_only_identical_caption_explanation": "On same-caption contrasting pairs (n=222), Uni_text_only_lr receives identical caption embeddings for both images, producing a 97.75% exact tie rate (strict win rate 0.00%, tie-aware random-chance ranking accuracy 0.5068).",
+  "same_person_subset_audit": {
+    "support": 20,
+    "c0_correct_count": 6,
+    "c2_correct_count": 12,
+    "statistical_caution": "With only n=20 validation examples in person_sbert_text_text, 6/20 (30.0%) vs 12/20 (60.0%) has wide binomial uncertainty and should NOT alone justify replacing C0 overall; retain both C0 and C2."
+  },
+  "non_semantic_shortcut_audit_val": {
+    "matched_0_means": {
+      "width": 446.022,
+      "height": 292.018,
+      "aspect": 1.533,
+      "kb": 47.608,
+      "qmean": 7.242,
+      "words": 17.677
+    },
+    "mismatched_1_means": {
+      "width": 463.717,
+      "height": 307.13,
+      "aspect": 1.548,
+      "kb": 48.362,
+      "qmean": 7.242,
+      "words": 17.717
+    }
+  },
+  "cal_and_test_untouched": true
+}

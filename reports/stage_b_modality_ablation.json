@@ -1,0 +1,30 @@
+{
+  "n_samples": 100,
+  "threshold": 0.74,
+  "elapsed_sec": 29.14,
+  "multimodal": {
+    "n": 100,
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.85,
+    "mean_score_pos": 0.8441,
+    "mean_score_neg": 0.2973,
+    "roc_auc": 0.938
+  },
+  "image_only_blank_caption": {
+    "n": 100,
+    "accuracy": 0.82,
+    "balanced_accuracy": 0.82,
+    "mean_score_pos": 0.801,
+    "mean_score_neg": 0.3881,
+    "roc_auc": 0.8654
+  },
+  "text_only_blank_image": {
+    "n": 100,
+    "accuracy": 0.55,
+    "balanced_accuracy": 0.55,
+    "mean_score_pos": 0.5658,
+    "mean_score_neg": 0.5353,
+    "roc_auc": 0.5398
+  },
+  "note": "Measures HAMMER modality ablation by blanking image or caption on DGM4 dev pairs. Prior Phase A3 CLIP unimodal baselines are documented separately and not conflated with HAMMER."
+}

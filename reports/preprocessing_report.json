@@ -1,0 +1,244 @@
+{
+  "total_validated": 14946,
+  "corrupted_or_missing_count": 0,
+  "group_distributions": {
+    "all": {
+      "count": 14946,
+      "formats": {
+        "JPEG": 14946
+      },
+      "modes": {
+        "RGB": 14946
+      },
+      "alpha_count": 0,
+      "exif_rotated_count": 0,
+      "width": {
+        "count": 14946,
+        "min": 207.0,
+        "p10": 341.0,
+        "median": 426.0,
+        "mean": 454.279,
+        "p90": 624.0,
+        "max": 5000.0
+      },
+      "height": {
+        "count": 14946,
+        "min": 193.0,
+        "p10": 256.0,
+        "median": 256.0,
+        "mean": 292.039,
+        "p90": 353.0,
+        "max": 5000.0
+      },
+      "aspect_ratio": {
+        "count": 14946,
+        "min": 0.435,
+        "p10": 1.32,
+        "median": 1.664,
+        "mean": 1.567,
+        "p90": 1.778,
+        "max": 4.062
+      },
+      "file_size_bytes": {
+        "count": 14946,
+        "min": 11809.0,
+        "p10": 24416.5,
+        "median": 39807.5,
+        "mean": 52538.931,
+        "p90": 81647.0,
+        "max": 4536423.0
+      },
+      "jpeg_qtable_mean": {
+        "count": 14946,
+        "min": 7.242,
+        "p10": 7.242,
+        "median": 7.242,
+        "mean": 7.242,
+        "p90": 7.242,
+        "max": 7.242
+      }
+    },
+    "pristine": {
+      "count": 6734,
+      "formats": {
+        "JPEG": 6734
+      },
+      "modes": {
+        "RGB": 6734
+      },
+      "alpha_count": 0,
+      "exif_rotated_count": 0,
+      "width": {
+        "count": 6734,
+        "min": 207.0,
+        "p10": 340.0,
+        "median": 426.0,
+        "mean": 454.725,
+        "p90": 624.0,
+        "max": 5000.0
+      },
+      "height": {
+        "count": 6734,
+        "min": 193.0,
+        "p10": 256.0,
+        "median": 256.0,
+        "mean": 293.112,
+        "p90": 358.7,
+        "max": 5000.0
+      },
+      "aspect_ratio": {
+        "count": 6734,
+        "min": 0.473,
+        "p10": 1.309,
+        "median": 1.664,
+        "mean": 1.564,
+        "p90": 1.778,
+        "max": 3.062
+      },
+      "file_size_bytes": {
+        "count": 6734,
+        "min": 11998.0,
+        "p10": 24708.3,
+        "median": 40967.5,
+        "mean": 53890.617,
+        "p90": 81695.6,
+        "max": 4536423.0
+      },
+      "jpeg_qtable_mean": {
+        "count": 6734,
+        "min": 7.242,
+        "p10": 7.242,
+        "median": 7.242,
+        "mean": 7.242,
+        "p90": 7.242,
+        "max": 7.242
+      }
+    },
+    "visual_manipulated": {
+      "count": 6328,
+      "formats": {
+        "JPEG": 6328
+      },
+      "modes": {
+        "RGB": 6328
+      },
+      "alpha_count": 0,
+      "exif_rotated_count": 0,
+      "width": {
+        "count": 6328,
+        "min": 256.0,
+        "p10": 341.0,
+        "median": 426.0,
+        "mean": 460.322,
+        "p90": 624.0,
+        "max": 4928.0
+      },
+      "height": {
+        "count": 6328,
+        "min": 255.0,
+        "p10": 256.0,
+        "median": 256.0,
+        "mean": 293.568,
+        "p90": 360.0,
+        "max": 3280.0
+      },
+      "aspect_ratio": {
+        "count": 6328,
+        "min": 0.435,
+        "p10": 1.332,
+        "median": 1.664,
+        "mean": 1.576,
+        "p90": 1.778,
+        "max": 3.25
+      },
+      "file_size_bytes": {
+        "count": 6328,
+        "min": 11809.0,
+        "p10": 24115.4,
+        "median": 38386.0,
+        "mean": 52306.207,
+        "p90": 82639.4,
+        "max": 3307252.0
+      },
+      "jpeg_qtable_mean": {
+        "count": 6328,
+        "min": 7.242,
+        "p10": 7.242,
+        "median": 7.242,
+        "mean": 7.242,
+        "p90": 7.242,
+        "max": 7.242
+      }
+    },
+    "text_only_manipulated": {
+      "count": 1884,
+      "formats": {
+        "JPEG": 1884
+      },
+      "modes": {
+        "RGB": 1884
+      },
+      "alpha_count": 0,
+      "exif_rotated_count": 0,
+      "width": {
+        "count": 1884,
+        "min": 256.0,
+        "p10": 333.0,
+        "median": 426.0,
+        "mean": 432.387,
+        "p90": 624.0,
+        "max": 1040.0
+      },
+      "height": {
+        "count": 1884,
+        "min": 255.0,
+        "p10": 256.0,
+        "median": 256.0,
+        "mean": 283.07,
+        "p90": 351.0,
+        "max": 1400.0
+      },
+      "aspect_ratio": {
+        "count": 1884,
+        "min": 0.457,
+        "p10": 1.282,
+        "median": 1.664,
+        "mean": 1.546,
+        "p90": 1.778,
+        "max": 4.062
+      },
+      "file_size_bytes": {
+        "count": 1884,
+        "min": 13941.0,
+        "p10": 24790.7,
+        "median": 40108.0,
+        "mean": 48489.263,
+        "p90": 77421.9,
+        "max": 833922.0
+      },
+      "jpeg_qtable_mean": {
+        "count": 1884,
+        "min": 7.242,
+        "p10": 7.242,
+        "median": 7.242,
+        "mean": 7.242,
+        "p90": 7.242,
+        "max": 7.242
+      }
+    }
+  },
+  "clip_center_crop_bbox_audit": {
+    "visual_samples_with_bbox": 6328,
+    "retention_stats": {
+      "count": 6328,
+      "min": 0.0,
+      "p10": 0.338,
+      "median": 1.0,
+      "mean": 0.847,
+      "p90": 1.0,
+      "max": 1.0
+    },
+    "pct_with_retention_lt_0_5": 13.05,
+    "pct_fully_cropped_out_zero": 5.42
+  }
+}

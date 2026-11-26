@@ -1,0 +1,195 @@
+{
+  "purpose": "Phase A6 development-only qualitative comparison vs Stage A (no verdicts assigned).",
+  "human_review_status": "PENDING",
+  "scenarios": [
+    {
+      "scenario_id": "1_genuine_accurate_caption",
+      "category": "Genuine photograph with an accurate caption",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "matched_original"
+      },
+      "stage_a": {
+        "synthetic": 8e-06,
+        "manipulation": 0.377883,
+        "visual": 0.518555,
+        "textual": 0.194209,
+        "mismatch": 0.282895,
+        "clip_cos": 0.308602
+      },
+      "phase_a6": {
+        "synthetic": 7.9e-05,
+        "manipulation": 0.027258,
+        "visual": 0.461131,
+        "textual": 0.02542,
+        "mismatch": 0.282895,
+        "clip_cos": 0.308602,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "2_genuine_plausible_incorrect_caption",
+      "category": "Genuine photograph with a plausible but incorrect caption",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "mismatched (scene_resnet_place)"
+      },
+      "stage_a": {
+        "synthetic": 2.9e-05,
+        "manipulation": 0.063357,
+        "visual": 0.078704,
+        "textual": 0.194209,
+        "mismatch": 0.388239,
+        "clip_cos": 0.27123
+      },
+      "phase_a6": {
+        "synthetic": 0.0,
+        "manipulation": 0.005798,
+        "visual": 0.030272,
+        "textual": 0.02542,
+        "mismatch": 0.388239,
+        "clip_cos": 0.27123,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "3_genuine_unrelated_caption",
+      "category": "Genuine photograph with an unrelated caption",
+      "source_manifest": "newsclippings_val_v1.csv (constructed dev mismatch)",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "unrelated_dev_caption"
+      },
+      "stage_a": {
+        "synthetic": 8e-06,
+        "manipulation": 0.999972,
+        "visual": 0.518555,
+        "textual": 0.406879,
+        "mismatch": 0.808239,
+        "clip_cos": 0.122401
+      },
+      "phase_a6": {
+        "synthetic": 7.9e-05,
+        "manipulation": 1.0,
+        "visual": 0.461131,
+        "textual": 0.447038,
+        "mismatch": 0.808239,
+        "clip_cos": 0.122401,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "4_ai_image_honestly_disclosed",
+      "category": "AI-generated image honestly disclosed as synthetic",
+      "source_manifest": "genimage_eval_v1.csv",
+      "known_annotations": {
+        "image_origin": "synthetic (BigGAN)",
+        "intent": "honestly_disclosed"
+      },
+      "stage_a": {
+        "synthetic": 0.999949,
+        "manipulation": 0.824278,
+        "visual": 0.987615,
+        "textual": 0.187041,
+        "mismatch": 0.640047,
+        "clip_cos": 0.190242
+      },
+      "phase_a6": {
+        "synthetic": 1.0,
+        "manipulation": 0.999999,
+        "visual": 0.878884,
+        "textual": 0.020964,
+        "mismatch": 0.640047,
+        "clip_cos": 0.190242,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "5_ai_image_deceptive_real_claim",
+      "category": "AI-generated image deceptively presented as a real photograph",
+      "source_manifest": "genimage_eval_v1.csv",
+      "known_annotations": {
+        "image_origin": "synthetic (BigGAN)",
+        "intent": "deceptive_provenance_claim"
+      },
+      "stage_a": {
+        "synthetic": 0.999949,
+        "manipulation": 0.997939,
+        "visual": 0.987615,
+        "textual": 0.471434,
+        "mismatch": 0.775694,
+        "clip_cos": 0.137954
+      },
+      "phase_a6": {
+        "synthetic": 1.0,
+        "manipulation": 0.999908,
+        "visual": 0.878884,
+        "textual": 0.017177,
+        "mismatch": 0.775694,
+        "clip_cos": 0.137954,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "6_manipulated_face_consistent_caption",
+      "category": "Manipulated image (face swap) with otherwise original caption",
+      "source_manifest": "dgm4_val_dgm4_v1.csv",
+      "known_annotations": {
+        "visual_manipulation": "face_swap",
+        "textual_manipulation": "none (0)"
+      },
+      "stage_a": {
+        "synthetic": 0.341103,
+        "manipulation": 0.964392,
+        "visual": 0.9956,
+        "textual": 0.212018,
+        "mismatch": 0.403866,
+        "clip_cos": 0.266094
+      },
+      "phase_a6": {
+        "synthetic": 0.483784,
+        "manipulation": 0.960836,
+        "visual": 0.982909,
+        "textual": 0.070432,
+        "mismatch": 0.403866,
+        "clip_cos": 0.266094,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    },
+    {
+      "scenario_id": "7_specific_external_evidence_claim",
+      "category": "Specific factual claim requiring external verification",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "note": "numeric/factual audit beyond Stage A image-text consistency"
+      },
+      "stage_a": {
+        "synthetic": 0.036903,
+        "manipulation": 0.02711,
+        "visual": 0.641372,
+        "textual": 0.109557,
+        "mismatch": 0.422991,
+        "clip_cos": 0.259894
+      },
+      "phase_a6": {
+        "synthetic": 0.003016,
+        "manipulation": 0.51994,
+        "visual": 0.497601,
+        "textual": 0.385953,
+        "mismatch": 0.422991,
+        "clip_cos": 0.259894,
+        "verdict": null
+      },
+      "human_review_status": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "protected_sources": [
+    "dgm4_val_dgm4_v1.csv",
+    "dgm4_test_dgm4_v1.csv",
+    "dgm4_test_donor_disjoint_v1.csv",
+    "dgm4_cal_clean_v1.csv",
+    "pilot_cal_reserved_v1.csv",
+    "newsclippings_train_v1.csv",
+    "newsclippings_val_v1.csv",
+    "newsclippings_cal_v1.csv",
+    "newsclippings_test_v1.csv",
+    "VERITE.zip (captions)"
+  ],
+  "rejected_from_raw_train": {
+    "protected_id_or_donor": 10110,
+    "protected_or_short_caption": 1253,
+    "already_in_v1": 38176,
+    "duplicate_oid_in_new_pool": 113511,
+    "decode_failures": 0,
+    "exact_hash_collisions": 69,
+    "near_phash_collisions": 80
+  },
+  "total_eligible_unique_oid_capacity_in_local_dgm4": 54913,
+  "final_overlaps_against_protected": {
+    "id_or_donor_overlap": 0,
+    "sha256_overlap": 0,
+    "phash_overlap": 0,
+    "norm_caption_overlap": 0
+  },
+  "leakage_free": true,
+  "verite_check_limitation": "VERITE check uses normalized captions/article texts only because external VERITE images are not unpacked locally."
+}

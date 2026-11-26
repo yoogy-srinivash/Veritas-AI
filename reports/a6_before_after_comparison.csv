@@ -1,0 +1,14 @@
+task,stage,model,accuracy,balanced_accuracy,macro_f1,roc_auc,pristine_or_nat_spec
+"DGM4 Overall (val n=2,250)","Stage A (9,779)",M1_ref_256_64_unscaled (F1 lead),0.6964,0.6846,0.6746,0.756,0.6482
+"DGM4 Overall (val n=2,250)","Stage A (9,779)",M1_reg_128_32_scaled (BalAcc lead),0.6738,0.6989,0.6662,0.7577,0.776
+"DGM4 Overall (val n=2,250)","A6.1 Expanded (28,408)",v2_M1_single_128_scaled,0.6978,0.7176,0.6885,0.7905,0.7787
+"DGM4 Overall (val n=2,250)","A6.4 CLIP+DeBERTa (28,408)",A6_M1_mlp_256_64_clip_deberta,0.7027,0.7407,0.698,0.7982,0.8577
+"DGM4 Overall (val n=2,250)","A6.4 OOF Decision (28,408)",A6_M2_meta_mlp16_clip_deberta_oof,0.6916,0.7239,0.6857,0.7987,0.8235
+DGM4 Visual Specialist,"Stage A (9,779)",aux_visual_lr (CLIP),0.6938,0.6941,0.693,0.7785,0.6979
+DGM4 Visual Specialist,"A6.1 Expanded (28,408)",v2_aux_visual_lr (CLIP),0.7129,0.7129,0.712,0.7973,0.7133
+DGM4 Textual Specialist,"Stage A (9,779)",aux_textual_lr (CLIP),0.6476,0.6312,0.6042,0.6734,0.6661
+DGM4 Textual Specialist,"A6.3 DeBERTa (28,408)",DeBERTa_frozen_MLP128,0.7462,0.6994,0.6893,0.7755,0.7992
+DGM4 Textual Specialist,"A6.3 DeBERTa FT (28,408)",DeBERTa_top2_fine_tuned_toksup,0.7204,0.7509,0.6952,0.8401,0.686
+NewsCLIPpings Consistency,A5/A6 Retained,C0_clip_cosine_dev_thresh,0.8027,0.8027,0.8021,0.8745,0.8565
+"GenImage Unseen QF=96 (n=1,040)",Stage A Baseline,Frozen_UniversalFakeDetect,0.5692,0.5692,0.4853,0.7897,0.9731
+"GenImage Unseen QF=96 (n=1,040)",A6.5 Bias-Controlled,A6_Syn_MLP_128_NormCLIP,0.899,0.899,0.899,0.9704,0.9231

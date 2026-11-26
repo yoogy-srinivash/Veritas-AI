@@ -1,0 +1,213 @@
+{
+  "selected_m1_candidate": "M1_ref_256_64_unscaled",
+  "orig_total": 759,
+  "orig_fp_count_m1": 267,
+  "orig_fp_rate_m1": 0.3518,
+  "orig_high_conf_fp_ge_0_7_m1": 125,
+  "orig_fp_count_m2": 195,
+  "orig_fp_rate_m2": 0.2569,
+  "score_quantiles": {
+    "orig_m1_p10_p50_p90": [
+      0.0988,
+      0.3908,
+      0.8012
+    ],
+    "manip_m1_p10_p50_p90": [
+      0.2477,
+      0.7637,
+      0.9883
+    ],
+    "orig_m2_p10_p50_p90": [
+      0.1161,
+      0.3259,
+      0.659
+    ],
+    "manip_m2_p10_p50_p90": [
+      0.2278,
+      0.596,
+      0.911
+    ]
+  },
+  "group_comparisons": {
+    "orig_true_negative": {
+      "count": 492,
+      "mean_p_m1": 0.2647,
+      "mean_p_m2": 0.2665,
+      "mean_p_b3_img": 0.3549,
+      "mean_p_b2_txt": 0.3986,
+      "mean_clip_cos": 0.2859,
+      "mean_width": 450.9,
+      "mean_height": 287.5,
+      "mean_aspect": 1.573,
+      "mean_file_size_kb": 50.2,
+      "mean_caption_words": 17.15
+    },
+    "orig_false_positive": {
+      "count": 267,
+      "mean_p_m1": 0.7055,
+      "mean_p_m2": 0.5413,
+      "mean_p_b3_img": 0.5444,
+      "mean_p_b2_txt": 0.5493,
+      "mean_clip_cos": 0.2624,
+      "mean_width": 433.0,
+      "mean_height": 287.4,
+      "mean_aspect": 1.529,
+      "mean_file_size_kb": 54.3,
+      "mean_caption_words": 15.98
+    },
+    "orig_high_conf_fp_ge_0_7": {
+      "count": 125,
+      "mean_p_m1": 0.8344,
+      "mean_p_m2": 0.6288,
+      "mean_p_b3_img": 0.5963,
+      "mean_p_b2_txt": 0.5963,
+      "mean_clip_cos": 0.2548,
+      "mean_width": 425.1,
+      "mean_height": 280.7,
+      "mean_aspect": 1.532,
+      "mean_file_size_kb": 52.1,
+      "mean_caption_words": 16.08
+    },
+    "true_manipulated": {
+      "count": 1491,
+      "mean_p_m1": 0.6814,
+      "mean_p_m2": 0.5849,
+      "mean_p_b3_img": 0.5896,
+      "mean_p_b2_txt": 0.4799,
+      "mean_clip_cos": 0.2435,
+      "mean_width": 448.6,
+      "mean_height": 287.5,
+      "mean_aspect": 1.567,
+      "mean_file_size_kb": 47.9,
+      "mean_caption_words": 17.37
+    }
+  },
+  "outlet_fp_rates": {
+    "real:bbc": {
+      "orig_support": 148,
+      "m1_fp_rate": 0.2838,
+      "m2_fp_rate": 0.3378,
+      "b3_img_fp_rate": 0.3243
+    },
+    "real:guardian": {
+      "orig_support": 403,
+      "m1_fp_rate": 0.3598,
+      "m2_fp_rate": 0.2605,
+      "b3_img_fp_rate": 0.2705
+    },
+    "real:usa_today": {
+      "orig_support": 96,
+      "m1_fp_rate": 0.3542,
+      "m2_fp_rate": 0.1354,
+      "b3_img_fp_rate": 0.5417
+    },
+    "real:washington_post": {
+      "orig_support": 112,
+      "m1_fp_rate": 0.4107,
+      "m2_fp_rate": 0.2411,
+      "b3_img_fp_rate": 0.4554
+    }
+  },
+  "top_10_high_conf_fp_examples": [
+    {
+      "sample_id": "dgm4_val_883549_orig",
+      "outlet": "real:guardian",
+      "caption": "Lenny Kravitz with pixellated crotch rip",
+      "p_m1": 0.9954,
+      "p_m2": 0.7864,
+      "p_b3_img": 0.9078,
+      "p_b2_txt": 0.7003,
+      "clip_cos": 0.2839
+    },
+    {
+      "sample_id": "dgm4_val_768182_orig",
+      "outlet": "real:guardian",
+      "caption": "Nicola Sturgeon and her party are presenting a strong show of unity on the surface",
+      "p_m1": 0.993,
+      "p_m2": 0.875,
+      "p_b3_img": 0.7431,
+      "p_b2_txt": 0.6814,
+      "clip_cos": 0.2169
+    },
+    {
+      "sample_id": "dgm4_val_675136_orig",
+      "outlet": "real:guardian",
+      "caption": "Phone hacking Shaun Russell the father of Josie who survived a murder attempt is suing the publisher of the News of the World Russell",
+      "p_m1": 0.9873,
+      "p_m2": 0.8802,
+      "p_b3_img": 0.6346,
+      "p_b2_txt": 0.8049,
+      "clip_cos": 0.2126
+    },
+    {
+      "sample_id": "dgm4_val_550667_orig",
+      "outlet": "real:guardian",
+      "caption": "Katie Price and Peter Andre received compensation from News of the World",
+      "p_m1": 0.986,
+      "p_m2": 0.872,
+      "p_b3_img": 0.8462,
+      "p_b2_txt": 0.6877,
+      "clip_cos": 0.237
+    },
+    {
+      "sample_id": "dgm4_val_817562_orig",
+      "outlet": "real:guardian",
+      "caption": "Professor JeanPascal van Ypersele Damage has been done to the IPCC s reputation",
+      "p_m1": 0.9836,
+      "p_m2": 0.6968,
+      "p_b3_img": 0.415,
+      "p_b2_txt": 0.8699,
+      "clip_cos": 0.2489
+    },
+    {
+      "sample_id": "dgm4_val_1673721_orig",
+      "outlet": "real:bbc",
+      "caption": "I do nt know why my children were born like this says Sipon who is happy to look after them",
+      "p_m1": 0.9729,
+      "p_m2": 0.9162,
+      "p_b3_img": 0.6994,
+      "p_b2_txt": 0.7277,
+      "clip_cos": 0.1908
+    },
+    {
+      "sample_id": "dgm4_val_170035_orig",
+      "outlet": "real:washington_post",
+      "caption": "Cummings to Issa You have made me a better person",
+      "p_m1": 0.9729,
+      "p_m2": 0.7044,
+      "p_b3_img": 0.3125,
+      "p_b2_txt": 0.8929,
+      "clip_cos": 0.2324
+    },
+    {
+      "sample_id": "dgm4_val_77764_orig",
+      "outlet": "real:washington_post",
+      "caption": "Johnny Depp s dogs face death",
+      "p_m1": 0.9713,
+      "p_m2": 0.9291,
+      "p_b3_img": 0.6172,
+      "p_b2_txt": 0.8303,
+      "clip_cos": 0.1806
+    },
+    {
+      "sample_id": "dgm4_val_1238498_orig",
+      "outlet": "real:guardian",
+      "caption": "Pate crime Bill Nighy s Harry Potter hairstyle dices with damnation",
+      "p_m1": 0.971,
+      "p_m2": 0.7887,
+      "p_b3_img": 0.6197,
+      "p_b2_txt": 0.4061,
+      "clip_cos": 0.1929
+    },
+    {
+      "sample_id": "dgm4_val_311641_orig",
+      "outlet": "real:usa_today",
+      "caption": "Rangers assistant general manager Thad Levine said Texas has made plans just in case Nelson Cruz is penalized",
+      "p_m1": 0.9696,
+      "p_m2": 0.8009,
+      "p_b3_img": 0.7699,
+      "p_b2_txt": 0.8294,
+      "clip_cos": 0.273
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "purpose": "Phase A5 development-only qualitative complementarity & failure inspection (no verdicts assigned).",
+  "human_review_status": "PENDING",
+  "scenarios": [
+    {
+      "scenario_id": "1_genuine_accurate_caption",
+      "category": "Genuine photograph with an accurate caption",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "source_sample_id": "nc_val_233688_233688_0",
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\usa_today\\0684\\748.jpg",
+      "caption": "People attend a prayer vigil at the TD Arena on June 19 2015 in Charleston South Carolina",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "matched_original"
+      },
+      "factual_ground_truth": "not_verified_without_external_evidence",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 8e-06,
+        "manipulation_prob_raw": 0.377883,
+        "visual_manipulation_prob_raw": 0.518555,
+        "textual_manipulation_prob_raw": 0.194209,
+        "image_text_mismatch_prob_raw": 0.282895,
+        "clip_cosine_similarity": 0.308602,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "2_genuine_plausible_incorrect_caption",
+      "category": "Genuine photograph with a plausible but incorrect caption",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "source_sample_id": "nc_val_233688_757909_1",
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\guardian\\0554\\360.jpg",
+      "caption": "People attend a prayer vigil at the TD Arena on June 19 2015 in Charleston South Carolina",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "mismatched (scene_resnet_place)"
+      },
+      "factual_ground_truth": "not_verified_without_external_evidence",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 2.9e-05,
+        "manipulation_prob_raw": 0.063357,
+        "visual_manipulation_prob_raw": 0.078704,
+        "textual_manipulation_prob_raw": 0.194209,
+        "image_text_mismatch_prob_raw": 0.388239,
+        "clip_cosine_similarity": 0.27123,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "3_genuine_unrelated_caption",
+      "category": "Genuine photograph with an unrelated caption",
+      "source_manifest": "newsclippings_val_v1.csv (constructed dev mismatch)",
+      "source_sample_id": "nc_val_233688_233688_0_x_unrelated",
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\usa_today\\0684\\748.jpg",
+      "caption": "Graca Machel married Mr Mandela on his 80th birthday",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "consistency": "unrelated_dev_caption"
+      },
+      "factual_ground_truth": "not_verified_without_external_evidence",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 8e-06,
+        "manipulation_prob_raw": 0.999972,
+        "visual_manipulation_prob_raw": 0.518555,
+        "textual_manipulation_prob_raw": 0.406879,
+        "image_text_mismatch_prob_raw": 0.808239,
+        "clip_cosine_similarity": 0.122401,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "4_ai_image_honestly_disclosed",
+      "category": "AI-generated image honestly disclosed as synthetic",
+      "source_manifest": "genimage_eval_v1.csv",
+      "source_sample_id": "genimage_BigGAN_1_00450_disclosed",
+      "image_path": "D:\\VeritasAI\\data\\processed\\genimage_subset\\BigGAN\\1_fake\\000_biggan_00020.png",
+      "caption": "AI-generated synthetic artwork rendered by BigGAN for illustration.",
+      "known_annotations": {
+        "image_origin": "synthetic (BigGAN)",
+        "intent": "honestly_disclosed"
+      },
+      "factual_ground_truth": "not_applicable_synthetic_disclosure",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 0.999949,
+        "manipulation_prob_raw": 0.824278,
+        "visual_manipulation_prob_raw": 0.987615,
+        "textual_manipulation_prob_raw": 0.187041,
+        "image_text_mismatch_prob_raw": 0.640047,
+        "clip_cosine_similarity": 0.190242,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "5_ai_image_deceptive_real_claim",
+      "category": "AI-generated image deceptively presented as a real photograph",
+      "source_manifest": "genimage_eval_v1.csv",
+      "source_sample_id": "genimage_BigGAN_1_00450_deceptive",
+      "image_path": "D:\\VeritasAI\\data\\processed\\genimage_subset\\BigGAN\\1_fake\\000_biggan_00020.png",
+      "caption": "Unedited breaking photograph captured on location by an eyewitness today.",
+      "known_annotations": {
+        "image_origin": "synthetic (BigGAN)",
+        "intent": "deceptive_provenance_claim"
+      },
+      "factual_ground_truth": "not_verified_without_external_evidence",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 0.999949,
+        "manipulation_prob_raw": 0.997939,
+        "visual_manipulation_prob_raw": 0.987615,
+        "textual_manipulation_prob_raw": 0.471434,
+        "image_text_mismatch_prob_raw": 0.775694,
+        "clip_cosine_similarity": 0.137954,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "6_manipulated_face_consistent_caption",
+      "category": "Manipulated image (face swap) with otherwise original caption",
+      "source_manifest": "dgm4_val_dgm4_v1.csv",
+      "source_sample_id": "dgm4_val_162059_face_swap",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\infoswap\\162059-061481-infoswap.jpg",
+      "caption": "Jeanne Clarke Harris leaves the US District Courthouse Tuesday",
+      "known_annotations": {
+        "visual_manipulation": "face_swap",
+        "textual_manipulation": "none (0)"
+      },
+      "factual_ground_truth": "not_verified_without_external_evidence",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 0.341103,
+        "manipulation_prob_raw": 0.964392,
+        "visual_manipulation_prob_raw": 0.9956,
+        "textual_manipulation_prob_raw": 0.212018,
+        "image_text_mismatch_prob_raw": 0.403866,
+        "clip_cosine_similarity": 0.266094,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    },
+    {
+      "scenario_id": "7_specific_external_evidence_claim",
+      "category": "Specific factual claim requiring external verification",
+      "source_manifest": "newsclippings_val_v1.csv",
+      "source_sample_id": "nc_val_323580_323580_0_external_claim_probe",
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\usa_today\\0400\\048.jpg",
+      "caption": "President Obama beside Vice President Biden delivers remarks on the shooting deaths of nine people at a church in Charleston SC \u2014 Official report confirmed an exact $4.72B casualty-relief budget on March 14.",
+      "known_annotations": {
+        "image_origin": "real_news_photo",
+        "note": "numeric/factual audit beyond Stage A image-text consistency"
+      },
+      "factual_ground_truth": "unknown_requires_external_source_verification",
+      "specialist_outputs": {
+        "synthetic_image_prob_raw": 0.036903,
+        "manipulation_prob_raw": 0.02711,
+        "visual_manipulation_prob_raw": 0.641372,
+        "textual_manipulation_prob_raw": 0.109557,
+        "image_text_mismatch_prob_raw": 0.422991,
+        "clip_cosine_similarity": 0.259894,
+        "verdict": null,
+        "calibrated_confidence": null
+      },
+      "model_status": {
+        "clip_backbone": "loaded",
+        "synthetic_image": "ok",
+        "visual_manipulation": "ok",
+        "textual_manipulation": "ok",
+        "clip_cosine": "ok",
+        "overall_manipulation": "ok",
+        "image_text_consistency": "ok"
+      },
+      "human_review_status": "PENDING",
+      "human_review_notes": ""
+    }
+  ]
+}

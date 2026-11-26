@@ -1,0 +1,52 @@
+{
+  "original_test_manifest": "data/manifests/dgm4_test_dgm4_v1.csv",
+  "original_test_count": 2246,
+  "original_test_overall_counts": {
+    "0": 747,
+    "1": 1499
+  },
+  "shared_val_test_donor_ids": [
+    "139756",
+    "1435",
+    "155765",
+    "157486",
+    "160544",
+    "161838",
+    "201360",
+    "23913",
+    "36567",
+    "443",
+    "50572",
+    "56933",
+    "60017",
+    "6249",
+    "65975",
+    "7159",
+    "71990"
+  ],
+  "excluded_from_strict_test_count": 17,
+  "excluded_categories": {
+    "face_swap": 15,
+    "face_swap&text_swap": 2
+  },
+  "strict_donor_disjoint_test_manifest": "data/manifests/dgm4_test_donor_disjoint_v1.csv",
+  "strict_donor_disjoint_test_sha256": "5bfa057293560e3c29d87e7eed49aed153dab649d439c9c0586aaed71f298ae7",
+  "strict_donor_disjoint_test_count": 2229,
+  "strict_donor_disjoint_overall_counts": {
+    "0": 747,
+    "1": 1482
+  },
+  "strict_donor_disjoint_category_counts": {
+    "orig": 747,
+    "face_swap": 452,
+    "face_attribute": 396,
+    "text_swap": 217,
+    "text_attribute": 88,
+    "face_swap&text_swap": 128,
+    "face_swap&text_attribute": 50,
+    "face_attribute&text_swap": 112,
+    "face_attribute&text_attribute": 39
+  },
+  "test_predictions_accessed": false,
+  "protocol_note": "Original dgm4_test_dgm4_v1.csv (2,246) is preserved unaltered for benchmark continuity; dgm4_test_donor_disjoint_v1.csv (2,229) removes the 17 rows sharing face-swap donor IDs with val. Neither subset removes samples based on predictions or difficulty."
+}

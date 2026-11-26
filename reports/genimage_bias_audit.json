@@ -1,0 +1,148 @@
+{
+  "repo_id": "nebula/GenImage-arrow",
+  "pinned_revision": "3f4b9f921a673be09a93b335ed728cea0c6ecf33",
+  "license": "cc-by-nc-sa-4.0",
+  "total_acquired_raw": 2396,
+  "unique_final_count": 2396,
+  "real_count": 1200,
+  "synthetic_count": 1196,
+  "real_bias_profile": {
+    "count": 1200,
+    "formats": {
+      "JPEG": 1200
+    },
+    "width_min_med_max": [
+      120,
+      500,
+      3264
+    ],
+    "height_min_med_max": [
+      90,
+      375,
+      2792
+    ],
+    "sub_224_count": 14,
+    "file_size_kb_med": 122.9,
+    "jpeg_qf_count": 1200,
+    "jpeg_qf_med": 96,
+    "jpeg_qf_distribution_top5": {
+      "96": 998,
+      "80": 32,
+      "75": 29,
+      "90": 14,
+      "92": 12
+    }
+  },
+  "synthetic_bias_profile": {
+    "count": 1196,
+    "formats": {
+      "PNG": 1196
+    },
+    "width_min_med_max": [
+      128,
+      256,
+      1024
+    ],
+    "height_min_med_max": [
+      128,
+      256,
+      1024
+    ],
+    "sub_224_count": 150,
+    "file_size_kb_med": 180.0,
+    "jpeg_qf_count": 0,
+    "jpeg_qf_med": null,
+    "jpeg_qf_distribution_top5": {}
+  },
+  "per_generator_summary": [
+    {
+      "generator": "ADM",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x375",
+      "fake_median_wh": "256x256",
+      "sub_224_count": 1
+    },
+    {
+      "generator": "BigGAN",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x399",
+      "fake_median_wh": "128x128",
+      "sub_224_count": 150
+    },
+    {
+      "generator": "Midjourney",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x375",
+      "fake_median_wh": "1024x1024",
+      "sub_224_count": 3
+    },
+    {
+      "generator": "VQDM",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x375",
+      "fake_median_wh": "256x256",
+      "sub_224_count": 2
+    },
+    {
+      "generator": "glide",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x376",
+      "fake_median_wh": "256x256",
+      "sub_224_count": 1
+    },
+    {
+      "generator": "stable_diffusion_v_1_4",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x375",
+      "fake_median_wh": "512x512",
+      "sub_224_count": 3
+    },
+    {
+      "generator": "stable_diffusion_v_1_5",
+      "total": 300,
+      "real_count": 150,
+      "synthetic_count": 150,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 150}",
+      "real_median_wh": "500x383",
+      "fake_median_wh": "512x512",
+      "sub_224_count": 2
+    },
+    {
+      "generator": "wukong",
+      "total": 296,
+      "real_count": 150,
+      "synthetic_count": 146,
+      "real_formats": "{\"JPEG\": 150}",
+      "fake_formats": "{\"PNG\": 146}",
+      "real_median_wh": "500x375",
+      "fake_median_wh": "512x512",
+      "sub_224_count": 2
+    }
+  ],
+  "bias_observation": "Severe format/compression asymmetry exists in raw GenImage: natural ImageNet photos are overwhelmingly JPEG, whereas AI-generated outputs across generators are predominantly lossless PNGs with generator-specific native resolutions (e.g., 256x256 for ADM/VQDM/glide/BigGAN, 512x512 for SD1.4/SD1.5/wukong, 1024x1024 for Midjourney)."
+}

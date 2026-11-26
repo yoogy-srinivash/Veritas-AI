@@ -1,0 +1,54 @@
+{
+  "train_exclusions": {
+    "original_train_count": 10450,
+    "excluded_eval_donor_or_target": 125,
+    "excluded_cal_union": 546,
+    "eligible_train_count": 9779
+  },
+  "val_vs_test_donor_audit": {
+    "shared_donor_ids_count": 17,
+    "shared_donor_ids": [
+      "139756",
+      "1435",
+      "155765",
+      "157486",
+      "160544",
+      "161838",
+      "201360",
+      "23913",
+      "36567",
+      "443",
+      "50572",
+      "56933",
+      "60017",
+      "6249",
+      "65975",
+      "7159",
+      "71990"
+    ],
+    "val_total": 2250,
+    "val_affected_rows": 17,
+    "val_affected_categories": {
+      "face_swap": 13,
+      "face_swap&text_swap": 3,
+      "face_swap&text_attribute": 1
+    },
+    "val_donor_disjoint_count": 2233,
+    "val_donor_disjoint_overall_counts": {
+      "0": 759,
+      "1": 1474
+    },
+    "test_total": 2246,
+    "test_affected_rows": 17,
+    "test_affected_categories": {
+      "face_swap": 15,
+      "face_swap&text_swap": 2
+    },
+    "test_donor_disjoint_count": 2229,
+    "test_donor_disjoint_overall_counts": {
+      "0": 747,
+      "1": 1482
+    },
+    "protocol_decision": "Primary benchmark uses the full frozen val (n=2,250) and later test (n=2,246) splits to preserve official prevalence; a stricter donor-disjoint evaluation (val_donor_disjoint n=2,233; test_donor_disjoint n=2,229) is reported alongside it."
+  }
+}

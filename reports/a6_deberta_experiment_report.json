@@ -1,0 +1,210 @@
+{
+  "model_id": "microsoft/deberta-v3-base",
+  "total_params": 183831552,
+  "top2_ft_trainable_params": 14570498,
+  "train_n": 28408,
+  "val_n": 2250,
+  "token_alignment_audit": {
+    "textual_manip_with_aligned_fake_text_pos": 7637,
+    "textual_manip_empty_or_unaligned_masked": 2054
+  },
+  "benchmarks": {
+    "frozen_extraction_train_30k": {
+      "cache_path": "D:\\VeritasAI\\data\\cache\\embeddings\\dgm4_30k_v2_deberta_v3_base.npz",
+      "size_mb": 49.09,
+      "num_samples": 28408,
+      "elapsed_sec": 37.676,
+      "samples_per_sec": 754.01,
+      "peak_allocated_mb": 1080.65,
+      "peak_reserved_mb": 1105.2
+    },
+    "frozen_extraction_val": {
+      "cache_path": "D:\\VeritasAI\\data\\cache\\embeddings\\dgm4_val_v1_deberta_v3_base.npz",
+      "size_mb": 3.87,
+      "num_samples": 2250,
+      "elapsed_sec": 4.611,
+      "samples_per_sec": 487.96,
+      "peak_allocated_mb": 1066.42,
+      "peak_reserved_mb": 1086.32
+    },
+    "top2_ft_4epochs": {
+      "best_epoch": 3,
+      "train_sec": 7043.53,
+      "peak_allocated_mb": 2157.64,
+      "peak_reserved_mb": 2380.27
+    }
+  },
+  "overall_manipulation_text_only_task": {
+    "DeBERTa_frozen_LR": {
+      "metrics": {
+        "n_samples": 2250,
+        "accuracy": 0.512,
+        "balanced_accuracy": 0.5616,
+        "macro_f1": 0.5116,
+        "precision_macro": 0.5592,
+        "recall_macro": 0.5616,
+        "roc_auc": 0.5893,
+        "pr_auc": 0.7481,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.3809,
+            "recall": 0.7141,
+            "f1": 0.4968,
+            "support": 759
+          },
+          "1_manipulated": {
+            "precision": 0.7376,
+            "recall": 0.4091,
+            "f1": 0.5263,
+            "support": 1491
+          }
+        },
+        "confusion_matrix": [
+          [
+            542,
+            217
+          ],
+          [
+            881,
+            610
+          ]
+        ]
+      },
+      "text_swap_any_recall": 0.4841,
+      "text_attribute_any_recall": 0.8936,
+      "text_swap_only_recall": 0.4819,
+      "text_attribute_only_recall": 0.9286,
+      "orig_text_specificity": 0.7211,
+      "selected_C": 0.005,
+      "cv_f1": 0.6402
+    }
+  },
+  "textual_manipulation_specialist_task": {
+    "DeBERTa_frozen_LR": {
+      "metrics": {
+        "n_samples": 2250,
+        "accuracy": 0.7062,
+        "balanced_accuracy": 0.6807,
+        "macro_f1": 0.6585,
+        "precision_macro": 0.6528,
+        "recall_macro": 0.6807,
+        "roc_auc": 0.7589,
+        "pr_auc": 0.5617,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.8449,
+            "recall": 0.735,
+            "f1": 0.7862,
+            "support": 1653
+          },
+          "1_manipulated": {
+            "precision": 0.4606,
+            "recall": 0.6265,
+            "f1": 0.5309,
+            "support": 597
+          }
+        },
+        "confusion_matrix": [
+          [
+            1215,
+            438
+          ],
+          [
+            223,
+            374
+          ]
+        ]
+      },
+      "text_swap_any_recall": 0.5134,
+      "text_attribute_any_recall": 0.8723,
+      "text_swap_only_recall": 0.5078,
+      "text_attribute_only_recall": 0.9524,
+      "orig_text_specificity": 0.735,
+      "selected_C": 0.005,
+      "cv_f1": 0.7013
+    },
+    "DeBERTa_frozen_MLP128": {
+      "metrics": {
+        "n_samples": 2250,
+        "accuracy": 0.7462,
+        "balanced_accuracy": 0.6994,
+        "macro_f1": 0.6893,
+        "precision_macro": 0.6828,
+        "recall_macro": 0.6994,
+        "roc_auc": 0.7755,
+        "pr_auc": 0.5941,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.8468,
+            "recall": 0.7992,
+            "f1": 0.8223,
+            "support": 1653
+          },
+          "1_manipulated": {
+            "precision": 0.5188,
+            "recall": 0.5997,
+            "f1": 0.5563,
+            "support": 597
+          }
+        },
+        "confusion_matrix": [
+          [
+            1321,
+            332
+          ],
+          [
+            239,
+            358
+          ]
+        ]
+      },
+      "text_swap_any_recall": 0.4963,
+      "text_attribute_any_recall": 0.8245,
+      "text_swap_only_recall": 0.5026,
+      "text_attribute_only_recall": 0.8929,
+      "orig_text_specificity": 0.7992
+    },
+    "DeBERTa_top2_fine_tuned_toksup": {
+      "metrics": {
+        "n_samples": 2250,
+        "accuracy": 0.7204,
+        "balanced_accuracy": 0.7509,
+        "macro_f1": 0.6952,
+        "precision_macro": 0.6978,
+        "recall_macro": 0.7509,
+        "roc_auc": 0.8401,
+        "pr_auc": 0.6994,
+        "per_class": {
+          "0_orig": {
+            "precision": 0.9116,
+            "recall": 0.686,
+            "f1": 0.7829,
+            "support": 1653
+          },
+          "1_manipulated": {
+            "precision": 0.4841,
+            "recall": 0.8157,
+            "f1": 0.6076,
+            "support": 597
+          }
+        },
+        "confusion_matrix": [
+          [
+            1134,
+            519
+          ],
+          [
+            110,
+            487
+          ]
+        ]
+      },
+      "text_swap_any_recall": 0.7555,
+      "text_attribute_any_recall": 0.9468,
+      "text_swap_only_recall": 0.7668,
+      "text_attribute_only_recall": 0.9643,
+      "orig_text_specificity": 0.686,
+      "best_epoch": 3
+    }
+  }
+}

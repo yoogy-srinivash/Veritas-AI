@@ -1,0 +1,47 @@
+{
+  "original_calibration_manifest": "data/manifests/pilot_cal_reserved_v1.csv",
+  "original_calibration_count": 500,
+  "excluded_for_pilot_donor_overlap_count": 3,
+  "excluded_records": [
+    {
+      "sample_id": "dgm4_train_574732_face_swap",
+      "manipulation_category": "face_swap",
+      "original_image_id": "574732",
+      "donor_id": "11917",
+      "content_group_id": "grp_574732"
+    },
+    {
+      "sample_id": "dgm4_train_1216330_face_swap&text_swap",
+      "manipulation_category": "face_swap&text_swap",
+      "original_image_id": "1216330",
+      "donor_id": "137002",
+      "content_group_id": "grp_1216330"
+    },
+    {
+      "sample_id": "dgm4_train_206961_face_swap",
+      "manipulation_category": "face_swap",
+      "original_image_id": "206961",
+      "donor_id": "46822",
+      "content_group_id": "grp_206961"
+    }
+  ],
+  "clean_calibration_manifest": "data/manifests/dgm4_cal_clean_v1.csv",
+  "clean_calibration_sha256": "d322c668d7dd78365e5030a6e5db3592a6b7f756bb579908cc956b2f151f7b2b",
+  "clean_calibration_count": 497,
+  "clean_calibration_overall_counts": {
+    "1": 247,
+    "0": 250
+  },
+  "clean_calibration_category_counts": {
+    "face_swap&text_attribute": 31,
+    "orig": 250,
+    "face_swap": 30,
+    "face_attribute": 32,
+    "text_swap": 31,
+    "face_swap&text_swap": 30,
+    "face_attribute&text_swap": 31,
+    "text_attribute": 31,
+    "face_attribute&text_attribute": 31
+  },
+  "zero_overlap_with_pilot_eligible_val_test": true
+}

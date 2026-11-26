@@ -1,0 +1,687 @@
+{
+  "selected_consistency_candidate": "C0_clip_cosine_dev_thresh",
+  "preprocessing_validation": {
+    "train": {
+      "count": 1469,
+      "bad_images": 0,
+      "empty_captions": 0,
+      "token_len_median": 21,
+      "token_len_max": 42,
+      "truncated_over_77_count": 0,
+      "truncated_over_77_pct": 0.0
+    },
+    "val": {
+      "count": 446,
+      "bad_images": 0,
+      "empty_captions": 0,
+      "token_len_median": 22,
+      "token_len_max": 41,
+      "truncated_over_77_count": 0,
+      "truncated_over_77_pct": 0.0
+    },
+    "cal": {
+      "count": 347,
+      "bad_images": 0,
+      "empty_captions": 0,
+      "token_len_median": 21,
+      "token_len_max": 38,
+      "truncated_over_77_count": 0,
+      "truncated_over_77_pct": 0.0
+    },
+    "test": {
+      "count": 497,
+      "bad_images": 0,
+      "empty_captions": 0,
+      "token_len_median": 20,
+      "token_len_max": 45,
+      "truncated_over_77_count": 0,
+      "truncated_over_77_pct": 0.0
+    }
+  },
+  "clip_extraction_cache_meta": {
+    "train": {
+      "split_tag": "nc_train",
+      "cache_key": "117034c9ed2053cb",
+      "npz_path": "D:\\VeritasAI\\data\\cache\\embeddings\\nc_train_clip_crop_117034c9ed2053cb.npz",
+      "manifest_sha256": "f9d53e79ac97a4e4d614a359a27523913f61f1ba52e9ad1431df0234936442db",
+      "model_id": "openai/clip-vit-large-patch14",
+      "preprocess_variant": "clip_crop",
+      "normalization": "l2_normalized",
+      "precision": "fp16",
+      "batch_size": 32,
+      "num_samples": 1469,
+      "embedding_dim": 768,
+      "elapsed_sec": 23.175,
+      "samples_per_sec": 63.39,
+      "peak_allocated_mb": 1152.58,
+      "peak_reserved_mb": 1243.61,
+      "loaded_from_cache": false
+    },
+    "val": {
+      "split_tag": "nc_val",
+      "cache_key": "4f4274a7ec213f9f",
+      "npz_path": "D:\\VeritasAI\\data\\cache\\embeddings\\nc_val_clip_crop_4f4274a7ec213f9f.npz",
+      "manifest_sha256": "54d2e124c8d1bc1bfe148f1c2be2ca736b196162c4dd1553890be5d374677f25",
+      "model_id": "openai/clip-vit-large-patch14",
+      "preprocess_variant": "clip_crop",
+      "normalization": "l2_normalized",
+      "precision": "fp16",
+      "batch_size": 32,
+      "num_samples": 446,
+      "embedding_dim": 768,
+      "elapsed_sec": 7.275,
+      "samples_per_sec": 61.3,
+      "peak_allocated_mb": 1152.58,
+      "peak_reserved_mb": 1235.22,
+      "loaded_from_cache": false
+    }
+  },
+  "test_partition_reserved_untouched": true,
+  "models": {
+    "Uni_image_only_lr": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.5067,
+      "balanced_accuracy": 0.5067,
+      "macro_f1": 0.5067,
+      "precision_macro": 0.5067,
+      "recall_macro": 0.5067,
+      "roc_auc": 0.4968,
+      "pr_auc": 0.4926,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5068,
+          "recall": 0.5022,
+          "f1": 0.5045,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.5067,
+          "recall": 0.5112,
+          "f1": 0.5089,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          112,
+          111
+        ],
+        [
+          109,
+          114
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.5022,
+            "mean_pred_prob": 0.494
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.35,
+            "mean_pred_prob": 0.4052
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.4545,
+            "mean_pred_prob": 0.4608
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.5905,
+            "mean_pred_prob": 0.5384
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.4605,
+            "mean_pred_prob": 0.4654
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.4375,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.5856,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.2117,
+          "pairwise_ranking_acc": 0.491
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.0,
+          "pairwise_ranking_acc": 0.0096
+        }
+      },
+      "selected_C": 0.5,
+      "group_cv_macro_f1": 0.498
+    },
+    "Uni_text_only_lr": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4999,
+      "precision_macro": 0.5,
+      "recall_macro": 0.5,
+      "roc_auc": 0.5001,
+      "pr_auc": 0.5005,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5,
+          "recall": 0.5157,
+          "f1": 0.5077,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.5,
+          "recall": 0.4843,
+          "f1": 0.492,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          115,
+          108
+        ],
+        [
+          115,
+          108
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.5157,
+            "mean_pred_prob": 0.4975
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.5,
+            "mean_pred_prob": 0.5029
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.6818,
+            "mean_pred_prob": 0.5066
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.4286,
+            "mean_pred_prob": 0.494
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.5,
+            "mean_pred_prob": 0.4981
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.5446,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.4234,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.0,
+          "pairwise_ranking_acc": 0.018
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.2308,
+          "pairwise_ranking_acc": 0.5096
+        }
+      },
+      "selected_C": 0.005,
+      "group_cv_macro_f1": 0.5013
+    },
+    "C0_clip_cosine_dev_thresh": {
+      "threshold": 0.385,
+      "n_samples": 446,
+      "accuracy": 0.8027,
+      "balanced_accuracy": 0.8027,
+      "macro_f1": 0.8021,
+      "precision_macro": 0.8062,
+      "recall_macro": 0.8027,
+      "roc_auc": 0.8745,
+      "pr_auc": 0.8904,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.7733,
+          "recall": 0.8565,
+          "f1": 0.8128,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.8392,
+          "recall": 0.7489,
+          "f1": 0.7915,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          191,
+          32
+        ],
+        [
+          56,
+          167
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.8565,
+            "mean_pred_prob": 0.3664
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.3,
+            "mean_pred_prob": 0.3806
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.8636,
+            "mean_pred_prob": 0.4147
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7333,
+            "mean_pred_prob": 0.3965
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.8553,
+            "mean_pred_prob": 0.4063
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.7589,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.7387,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.6261,
+          "pairwise_ranking_acc": 0.8919
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.5865,
+          "pairwise_ranking_acc": 0.875
+        }
+      },
+      "train_selected_cos_threshold": 0.23,
+      "train_macro_f1": 0.7927
+    },
+    "C1_linear_3073": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.7825,
+      "balanced_accuracy": 0.7825,
+      "macro_f1": 0.7817,
+      "precision_macro": 0.7867,
+      "recall_macro": 0.7825,
+      "roc_auc": 0.8471,
+      "pr_auc": 0.8576,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.752,
+          "recall": 0.843,
+          "f1": 0.7949,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.8214,
+          "recall": 0.722,
+          "f1": 0.7685,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          188,
+          35
+        ],
+        [
+          62,
+          161
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.843,
+            "mean_pred_prob": 0.341
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.45,
+            "mean_pred_prob": 0.5054
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7273,
+            "mean_pred_prob": 0.6864
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7143,
+            "mean_pred_prob": 0.6219
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.8026,
+            "mean_pred_prob": 0.6788
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.7232,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.7207,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.5901,
+          "pairwise_ranking_acc": 0.8604
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.5769,
+          "pairwise_ranking_acc": 0.8558
+        }
+      },
+      "selected_C": 0.001,
+      "group_cv_macro_f1": 0.7632
+    },
+    "C2_mlp_128_scaled": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.787,
+      "balanced_accuracy": 0.787,
+      "macro_f1": 0.7864,
+      "precision_macro": 0.7901,
+      "recall_macro": 0.787,
+      "roc_auc": 0.8435,
+      "pr_auc": 0.8543,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.7602,
+          "recall": 0.8386,
+          "f1": 0.7974,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.82,
+          "recall": 0.7354,
+          "f1": 0.7754,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          187,
+          36
+        ],
+        [
+          59,
+          164
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.8386,
+            "mean_pred_prob": 0.1978
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.6,
+            "mean_pred_prob": 0.5362
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.8182,
+            "mean_pred_prob": 0.764
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7143,
+            "mean_pred_prob": 0.6819
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7763,
+            "mean_pred_prob": 0.7565
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.75,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.7207,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.6036,
+          "pairwise_ranking_acc": 0.8649
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.5962,
+          "pairwise_ranking_acc": 0.8558
+        }
+      },
+      "seed_used": 42,
+      "multi_seed_mean_macro_f1": 0.7788,
+      "multi_seed_std_macro_f1": 0.0054,
+      "checkpoint": "D:\\VeritasAI\\checkpoints\\nc_C2_mlp_128_scaled.pt"
+    },
+    "C2_mlp_128_32_scaled": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.7848,
+      "balanced_accuracy": 0.7848,
+      "macro_f1": 0.7845,
+      "precision_macro": 0.7862,
+      "recall_macro": 0.7848,
+      "roc_auc": 0.8398,
+      "pr_auc": 0.8491,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.7657,
+          "recall": 0.8206,
+          "f1": 0.7922,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.8068,
+          "recall": 0.7489,
+          "f1": 0.7767,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          183,
+          40
+        ],
+        [
+          56,
+          167
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.8206,
+            "mean_pred_prob": 0.187
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.55,
+            "mean_pred_prob": 0.5156
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.8636,
+            "mean_pred_prob": 0.8156
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7429,
+            "mean_pred_prob": 0.7122
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7763,
+            "mean_pred_prob": 0.7572
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.7411,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.7568,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.5946,
+          "pairwise_ranking_acc": 0.8649
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.5769,
+          "pairwise_ranking_acc": 0.8558
+        }
+      },
+      "seed_used": 777,
+      "multi_seed_mean_macro_f1": 0.7797,
+      "multi_seed_std_macro_f1": 0.0039,
+      "checkpoint": "D:\\VeritasAI\\checkpoints\\nc_C2_mlp_128_32_scaled.pt"
+    },
+    "Diagnostic_DGM4_M1_reg_cross_task": {
+      "threshold": 0.5,
+      "n_samples": 446,
+      "accuracy": 0.7063,
+      "balanced_accuracy": 0.7063,
+      "macro_f1": 0.7055,
+      "precision_macro": 0.7085,
+      "recall_macro": 0.7063,
+      "roc_auc": 0.7469,
+      "pr_auc": 0.7678,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.687,
+          "recall": 0.7578,
+          "f1": 0.7207,
+          "support": 223
+        },
+        "1_manipulated": {
+          "precision": 0.73,
+          "recall": 0.6547,
+          "f1": 0.6903,
+          "support": 223
+        }
+      },
+      "confusion_matrix": [
+        [
+          169,
+          54
+        ],
+        [
+          77,
+          146
+        ]
+      ],
+      "subgroups": {
+        "by_category": {
+          "consistent_match": {
+            "support": 223,
+            "target_label": 0,
+            "accuracy_or_recall": 0.7578,
+            "mean_pred_prob": 0.3379
+          },
+          "person_sbert_text_text": {
+            "support": 20,
+            "target_label": 1,
+            "accuracy_or_recall": 0.55,
+            "mean_pred_prob": 0.5366
+          },
+          "scene_resnet_place": {
+            "support": 22,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7727,
+            "mean_pred_prob": 0.7071
+          },
+          "semantics_clip_text_image": {
+            "support": 105,
+            "target_label": 1,
+            "accuracy_or_recall": 0.6,
+            "mean_pred_prob": 0.6105
+          },
+          "semantics_clip_text_text": {
+            "support": 76,
+            "target_label": 1,
+            "accuracy_or_recall": 0.7237,
+            "mean_pred_prob": 0.7055
+          }
+        },
+        "mismatch_similarity_median": 0.4639,
+        "hard_semantic_mismatches_recall": 0.6964,
+        "hard_semantic_mismatches_support": 112,
+        "lower_similarity_mismatches_recall": 0.6126,
+        "lower_similarity_mismatches_support": 111,
+        "same_caption_contrasting": {
+          "count": 222,
+          "both_correct_rate": 0.4459,
+          "pairwise_ranking_acc": 0.7748
+        },
+        "same_image_contrasting": {
+          "count": 104,
+          "both_correct_rate": 0.4231,
+          "pairwise_ranking_acc": 0.75
+        }
+      },
+      "task_note": "Cross-task diagnostic only: trained on DGM4 manipulation, NOT NewsCLIPpings consistency."
+    }
+  }
+}

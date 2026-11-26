@@ -1,0 +1,21 @@
+{
+  "split_tag": "dgm4_eligible_train_v1",
+  "cache_key": "443cf8db4d95b3fd",
+  "npz_path": "D:\\VeritasAI\\data\\cache\\embeddings\\dgm4_eligible_train_v1_clip_crop_443cf8db4d95b3fd.npz",
+  "manifest_sha256": "990fa4027b8d6c991303925c6fa9f5735827194053a0d53d39f58bc010a9f917",
+  "model_id": "openai/clip-vit-large-patch14",
+  "preprocess_variant": "clip_crop",
+  "normalization": "l2_normalized",
+  "precision": "fp16",
+  "batch_size": 32,
+  "num_samples": 9779,
+  "reused_from_pilot_count": 2497,
+  "newly_extracted_count": 7282,
+  "trainable_clip_params": 0,
+  "elapsed_sec": 155.67,
+  "newly_extracted_samples_per_sec": 46.78,
+  "peak_allocated_mb": 1152.58,
+  "peak_reserved_mb": 1243.61,
+  "loaded_from_cache": false,
+  "val_cache_reused": "D:\\VeritasAI\\data\\cache\\embeddings\\dgm4_val_v1_clip_crop_00ee296013093c66.npz"
+}

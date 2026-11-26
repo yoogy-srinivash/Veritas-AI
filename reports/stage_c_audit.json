@@ -1,0 +1,30 @@
+{
+  "audit_date": "2026-11-25",
+  "scope": "Stage C pre-integration audit of Stage B",
+  "cal_dev_content_group_overlap": {
+    "cal_manifest": "data/manifests/dgm4_hammer_cal_v1.csv",
+    "cal_rows": 400,
+    "cal_unique_groups": 400,
+    "dev_manifest": "data/manifests/dgm4_hammer_dev_v1.csv",
+    "dev_rows": 1850,
+    "dev_unique_groups": 1808,
+    "shared_content_group_ids": 17,
+    "dev_rows_in_shared_groups": 26,
+    "sample_id_overlap": 0,
+    "test_group_overlap": 0,
+    "note": "DGM4 groups contain multiple variants (orig + manipulated); cal and dev share 17 groups (26 dev rows) because partitioning deduplicated cal internally and split by sample_id. Threshold selection used dev only, and cal has 0 group overlap with both locked DGM4 test splits."
+  },
+  "locked_test_freeze_verification": {
+    "frozen_config": "checkpoints/stage_b_frozen_config.json",
+    "verified": true,
+    "note": "No locked test predictions (dgm4_test_donor_disjoint_v1, dgm4_test_dgm4_v1, genimage_a6_test_seen_v2, genimage_a6_test_unseen_v2) were used for calibration or threshold tuning. The borderline guard in verification_engine.py was finalized using dgm4_hammer_dev_v1.csv cases before final_eval.py executed."
+  },
+  "jpeg_abstention_guard_semantics": {
+    "rule": "0.74 <= manipulation_score_calibrated < 0.82 AND (synthetic_score_calibrated is None or < 0.15) AND (consistency_score_calibrated is None or < 0.50) -> UNCERTAIN",
+    "limitation": "Strong compression artifacts (e.g. JPEG QF<=70) can push calibrated manipulation probability above 0.82 (0.90+), bypassing the borderline guard (13/30 verdict changes under QF70 in stage_b_robustness_report.json). Disclosed as a remaining limitation; thresholds were not retuned on test data."
+  },
+  "preserved_statuses": {
+    "VERITE": "NOT_RUN (VERITE/images/ empty in data/raw/verite_meta/VERITE.zip)",
+    "human_explanation_review": "PENDING"
+  }
+}

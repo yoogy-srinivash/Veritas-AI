@@ -1,0 +1,36 @@
+{
+  "n_total": 497,
+  "n_accepted": 497,
+  "n_abstained": 0,
+  "abstain_rate": 0.0,
+  "threshold": 0.55,
+  "accuracy": 0.7706,
+  "balanced_accuracy": 0.7708,
+  "precision_macro": 0.7794,
+  "recall_macro": 0.7708,
+  "f1_macro": 0.7689,
+  "confusion_matrix": [
+    [
+      213,
+      35
+    ],
+    [
+      79,
+      170
+    ]
+  ],
+  "pristine_precision": 0.7295,
+  "pristine_recall": 0.8589,
+  "pristine_f1": 0.7889,
+  "pristine_support": 248,
+  "manipulated_precision": 0.8293,
+  "manipulated_recall": 0.6827,
+  "manipulated_f1": 0.7489,
+  "manipulated_support": 249,
+  "roc_auc": 0.8588,
+  "pr_auc": 0.8711,
+  "split": "newsclippings_test",
+  "note": "Only image_text_consistency_label is valid here; NC is not a manipulation benchmark.",
+  "n_missing_images": 0,
+  "elapsed_sec": 53.56
+}

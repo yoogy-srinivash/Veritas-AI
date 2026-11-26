@@ -1,0 +1,61 @@
+{
+  "dgm4_id_overlap_count": 0,
+  "dgm4_sha256_overlap_count": 0,
+  "dgm4_phash_overlap_count": 0,
+  "dgm4_norm_caption_overlap_count": 0,
+  "verite_norm_caption_overlap_count": 0,
+  "dgm4_hash_collisions_dropped_before_grouping": 19,
+  "cross_partition_phash_edges_resolved": 24,
+  "cross_partition_overlaps": {
+    "train_vs_val": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    },
+    "train_vs_cal": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    },
+    "train_vs_test": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    },
+    "val_vs_cal": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    },
+    "val_vs_test": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    },
+    "cal_vs_test": {
+      "content_group_id": 0,
+      "original_image_id": 0,
+      "original_caption_id": 0,
+      "image_sha256": 0,
+      "perceptual_hash": 0,
+      "caption_norm": 0
+    }
+  },
+  "total_cross_partition_violations": 0,
+  "leakage_free": true
+}

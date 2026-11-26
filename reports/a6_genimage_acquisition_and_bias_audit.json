@@ -1,0 +1,124 @@
+{
+  "source_repo": "nebula/GenImage-arrow",
+  "pinned_revision": "3f4b9f921a673be09a93b335ed728cea0c6ecf33",
+  "shards_source": "data/train/<generator>/ (strictly separate from data/test/ used in genimage_eval_v1.csv)",
+  "seen_generators": [
+    "ADM",
+    "BigGAN",
+    "VQDM",
+    "stable_diffusion_v_1_4"
+  ],
+  "unseen_generators": [
+    "glide",
+    "Midjourney",
+    "wukong",
+    "stable_diffusion_v_1_5"
+  ],
+  "total_clean_images": 6920,
+  "dedup_stats": {
+    "raw_streamed": 7040,
+    "removed_old_genimage_eval_overlap": 0,
+    "removed_exact_sha_or_filename_dups": 120,
+    "removed_near_phash_dups": 0
+  },
+  "bias_profile": {
+    "real_formats": {
+      "JPEG": 3400
+    },
+    "fake_formats": {
+      "PNG": 3520
+    },
+    "real_median_wh": "500x375",
+    "fake_median_wh": "256x256",
+    "real_jpeg_qf_median": 96,
+    "sub_224_real": 232,
+    "sub_224_fake": 620
+  },
+  "partitions": {
+    "train": {
+      "count": 3388,
+      "real_0": 1652,
+      "fake_1": 1736,
+      "generators": {
+        "ADM": 868,
+        "BigGAN": 784,
+        "VQDM": 868,
+        "stable_diffusion_v_1_4": 868
+      },
+      "unique_synsets_real": 723,
+      "unique_synsets_fake": 0,
+      "sha256": "92ed67332dcc807c017eb22ee4f2b72d3d3436753a0bdacbfe86c09d18e9be06"
+    },
+    "val_seen": {
+      "count": 726,
+      "real_0": 354,
+      "fake_1": 372,
+      "generators": {
+        "ADM": 186,
+        "BigGAN": 168,
+        "VQDM": 186,
+        "stable_diffusion_v_1_4": 186
+      },
+      "unique_synsets_real": 253,
+      "unique_synsets_fake": 0,
+      "sha256": "5c34d0bf6d0b1e5c78f287abddbe5bf531b0f02977c286b29b12d4c25fcef211"
+    },
+    "cal": {
+      "count": 360,
+      "real_0": 176,
+      "fake_1": 184,
+      "generators": {
+        "ADM": 92,
+        "BigGAN": 84,
+        "VQDM": 92,
+        "stable_diffusion_v_1_4": 92
+      },
+      "unique_synsets_real": 132,
+      "unique_synsets_fake": 0,
+      "sha256": "8032b61f8ea163c0ea9d68a41b7a6ed095a3cea3b03679022c0ed888d697d2e2"
+    },
+    "test_seen": {
+      "count": 366,
+      "real_0": 178,
+      "fake_1": 188,
+      "generators": {
+        "ADM": 94,
+        "BigGAN": 84,
+        "VQDM": 94,
+        "stable_diffusion_v_1_4": 94
+      },
+      "unique_synsets_real": 133,
+      "unique_synsets_fake": 0,
+      "sha256": "80a09d758d5ae0d82afcb7fe19a82a920f48534efa3f47cc38cc230e557098f1"
+    },
+    "val_unseen": {
+      "count": 1040,
+      "real_0": 520,
+      "fake_1": 520,
+      "generators": {
+        "Midjourney": 260,
+        "glide": 260,
+        "stable_diffusion_v_1_5": 260,
+        "wukong": 260
+      },
+      "unique_synsets_real": 406,
+      "unique_synsets_fake": 0,
+      "sha256": "81557f98beeeb62e63693e42c1490ac8ad559c29c885998e2cf358b9b1b6d0af"
+    },
+    "test_unseen": {
+      "count": 1040,
+      "real_0": 520,
+      "fake_1": 520,
+      "generators": {
+        "Midjourney": 260,
+        "glide": 260,
+        "stable_diffusion_v_1_5": 260,
+        "wukong": 260
+      },
+      "unique_synsets_real": 397,
+      "unique_synsets_fake": 0,
+      "sha256": "5bca800914531392e4477a662cf513878a4e05a6ab24c8fe17d0d47b7c99c172"
+    }
+  },
+  "disk_free_after_gb": 26.97
+}

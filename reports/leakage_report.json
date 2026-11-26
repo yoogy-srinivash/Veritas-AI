@@ -1,0 +1,74 @@
+{
+  "grouping_summary": {
+    "total_records": 15000,
+    "unique_content_groups": 14414,
+    "exact_sha256_duplicate_clusters": 181,
+    "exact_phash_duplicate_clusters": 243,
+    "near_phash_candidate_pairs": 328,
+    "caption_duplicate_clusters": 376
+  },
+  "conflicting_identical_inputs": [],
+  "pre_cleanup_leakage": {
+    "overlaps": {
+      "train_vs_val": {
+        "content_group_id": 19,
+        "original_image_id": 0,
+        "image_sha256": 1,
+        "perceptual_hash": 10,
+        "caption_norm": 0
+      },
+      "train_vs_test": {
+        "content_group_id": 21,
+        "original_image_id": 0,
+        "image_sha256": 1,
+        "perceptual_hash": 9,
+        "caption_norm": 0
+      },
+      "val_vs_test": {
+        "content_group_id": 2,
+        "original_image_id": 0,
+        "image_sha256": 0,
+        "perceptual_hash": 2,
+        "caption_norm": 0
+      }
+    },
+    "total_cross_split_violations": 65,
+    "leakage_free": false
+  },
+  "removed_test_for_val_overlap": 4,
+  "removed_train_for_eval_overlap": 50,
+  "post_cleanup_leakage": {
+    "overlaps": {
+      "train_vs_val": {
+        "content_group_id": 0,
+        "original_image_id": 0,
+        "image_sha256": 0,
+        "perceptual_hash": 0,
+        "caption_norm": 0
+      },
+      "train_vs_test": {
+        "content_group_id": 0,
+        "original_image_id": 0,
+        "image_sha256": 0,
+        "perceptual_hash": 0,
+        "caption_norm": 0
+      },
+      "val_vs_test": {
+        "content_group_id": 0,
+        "original_image_id": 0,
+        "image_sha256": 0,
+        "perceptual_hash": 0,
+        "caption_norm": 0
+      }
+    },
+    "total_cross_split_violations": 0,
+    "leakage_free": true
+  },
+  "corrupted_or_missing_samples": [],
+  "extract_report": {
+    "requested": 14822,
+    "extracted_new": 14822,
+    "skipped_existing": 0,
+    "missing_in_zip": []
+  }
+}

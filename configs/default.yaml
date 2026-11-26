@@ -1,0 +1,72 @@
+# Multimodal Content Verification System — Default Configuration
+# Local-first execution on Windows 11 (RTX 4050 6 GB VRAM) with D: drive caches,
+# retaining Google Colab-compatible portability as a fallback.
+
+project:
+  name: multimodal-content-verification
+  stage: A
+  phase: A1
+  execution_mode: local_first
+  seed: 42
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  manifests: data/manifests
+  cache: data/cache
+  hf_cache: data/cache/hf
+  torch_cache: data/cache/torch
+  checkpoints: checkpoints
+  reports: reports
+
+models:
+  clip:
+    backbone_id: openai/clip-vit-large-patch14
+    embedding_dim: 768
+    image_size: 224
+    max_text_tokens: 77
+    freeze_encoders: true
+    use_fp16_on_cuda: true
+  ufd:
+    repo_url: https://github.com/WisconsinAIVision/UniversalFakeDetect
+    weights_url: https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/main/pretrained_weights/fc_weights.pth
+    local_weights_path: checkpoints/ufd_fc_weights.pth
+    num_classes: 1
+    embedding_dim: 768
+    use_normalized_features: false
+  fusion:
+    feature_mlp_hidden_dims: [512, 128]
+    feature_mlp_dropout: 0.3
+    decision_lr_c: 1.0
+
+datasets:
+  dgm4:
+    hf_repo_id: rshaojimmy/DGM4
+    github_url: https://github.com/hsrr/DGM4
+    license: Apache-2.0
+    smoke_target_size: 200
+    pilot_target_size: 2500
+    main_target_size: 15000
+    split_ratios:
+      train: 0.70
+      val: 0.15
+      test: 0.15
+  genimage:
+    github_url: https://github.com/GenImage-Dataset/GenImage
+    unbiased_ref_url: https://www.unbiased-genimage.org/
+    hf_stream_repo_id: nebula/GenImage-arrow
+    eval_target_size: 2400
+  verite:
+    zenodo_record_id: "10474450"
+    zenodo_url: https://zenodo.org/records/10474450
+    license: CC-BY-4.0
+    role: independent_eval_only
+
+training:
+  batch_size: 32
+  num_workers: 2
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+  max_epochs: 30
+  early_stopping_patience: 5
+  mixed_precision: true

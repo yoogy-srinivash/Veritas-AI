@@ -1,0 +1,15 @@
+{
+  "calibration_manifest": "data/manifests/pilot_cal_reserved_v1.csv",
+  "calibration_samples": 500,
+  "calibration_unique_groups": 499,
+  "eligible_vs_cal_sample_overlap": 0,
+  "eligible_vs_cal_group_overlap": 0,
+  "eligible_vs_cal_id_or_donor_overlap": 0,
+  "pilot_vs_cal_group_overlap": 0,
+  "pilot_vs_cal_donor_id_overlap_samples": [
+    "dgm4_train_1098215_face_swap&text_attribute",
+    "dgm4_train_1503625_face_swap",
+    "dgm4_train_347567_face_swap&text_attribute"
+  ],
+  "isolation_verified": true
+}

@@ -1,0 +1,551 @@
+{
+  "n_cases": 15,
+  "n_verdict_correct": 5,
+  "n_verdict_incorrect": 2,
+  "n_verdict_na": 8,
+  "note": "verdict_correct=null means no expected_verdict was specified (edge case or ambiguous).",
+  "cases": [
+    {
+      "case_id": "DC01_pristine_correct",
+      "description": "Pristine DGM4 image. Expected REAL.",
+      "ground_truth": 0,
+      "expected_verdict": "REAL",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\origin\\guardian\\0615\\205.jpg",
+      "caption": "Siya Mnyanda pictured bottom left with his family grew up believing he owed his good fortune to Nelson Mandela",
+      "verdict": "REAL",
+      "verdict_correct": true,
+      "manipulation_score_calibrated": 0.07624,
+      "manipulation_score_raw": 0.0,
+      "manipulation_types": {
+        "face_swap": 2e-05,
+        "face_attribute": 1e-05,
+        "text_swap": 1e-05,
+        "text_attribute": 1e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.02955,
+      "bbox_evidence": null,
+      "token_evidence": null,
+      "explanation": "No significant manipulation signals detected. The content appears authentic based on available evidence. Manipulation probability (calibrated): 0.076 (raw: 0.000). Most likely manipulation type: face replacement (probability: 0.000).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 1083.7
+    },
+    {
+      "case_id": "DC02_face_swap_detected",
+      "description": "Face-swap manipulation. Expected FAKE.",
+      "ground_truth": 1,
+      "expected_verdict": "FAKE",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\infoswap\\1270900-173475-infoswap.jpg",
+      "caption": "The former Australia prop Ben Darwin played under Eddie Jones during the 2003 Rugby World Cup",
+      "verdict": "FAKE",
+      "verdict_correct": true,
+      "manipulation_score_calibrated": 0.93254,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 0.99999,
+        "face_attribute": 2e-05,
+        "text_swap": 0.00034,
+        "text_attribute": 3e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.25744,
+      "bbox_evidence": [
+        297.1,
+        25.2,
+        349.1,
+        91.8
+      ],
+      "token_evidence": null,
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.933 (raw: 1.000). Most likely manipulation type: face replacement (probability: 1.000). Suspected manipulation region: pixels (297, 25) to (349, 92).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 104.2
+    },
+    {
+      "case_id": "DC03_text_attribute_manip",
+      "description": "Text attribute manipulation (subtle). May produce UNCERTAIN.",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\origin\\guardian\\0114\\524.jpg",
+      "caption": "John Mason lost the SNP winner of the Glasgow East byelection at the Tollcross Park leisure centre",
+      "verdict": "FAKE",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.92376,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 4e-05,
+        "face_attribute": 3e-05,
+        "text_swap": 6e-05,
+        "text_attribute": 0.99995
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.13112,
+      "bbox_evidence": null,
+      "token_evidence": [
+        {
+          "token": "lost",
+          "word_index": 2,
+          "prob": 0.9999
+        }
+      ],
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.924 (raw: 1.000). Most likely manipulation type: text attribute edit (probability: 1.000). Potentially altered caption tokens: \"lost\" (1.00).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 86.1
+    },
+    {
+      "case_id": "DC04_combined_manipulation",
+      "description": "Combined face+text manipulation.",
+      "ground_truth": 1,
+      "expected_verdict": "FAKE",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\simswap\\1466712-068109-simswap.jpg",
+      "caption": "Later in 2004 Spears moved on to backup dancer Kevin Federline",
+      "verdict": "FAKE",
+      "verdict_correct": true,
+      "manipulation_score_calibrated": 0.92376,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 0.99997,
+        "face_attribute": 2e-05,
+        "text_swap": 0.99901,
+        "text_attribute": 7e-05
+      },
+      "synthetic_score_calibrated": 0.12136,
+      "consistency_score_calibrated": 0.44065,
+      "bbox_evidence": [
+        197.2,
+        30.7,
+        268.2,
+        137.2
+      ],
+      "token_evidence": [
+        {
+          "token": "Later",
+          "word_index": 0,
+          "prob": 0.9956
+        },
+        {
+          "token": "2004",
+          "word_index": 2,
+          "prob": 0.9718
+        },
+        {
+          "token": "moved",
+          "word_index": 4,
+          "prob": 0.9869
+        },
+        {
+          "token": "backup",
+          "word_index": 7,
+          "prob": 0.9998
+        },
+        {
+          "token": "dancer",
+          "word_index": 8,
+          "prob": 0.9998
+        },
+        {
+          "token": "Kevin",
+          "word_index": 9,
+          "prob": 0.9995
+        },
+        {
+          "token": "Federline",
+          "word_index": 10,
+          "prob": 0.9995
+        }
+      ],
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.924 (raw: 1.000). Most likely manipulation type: face replacement (probability: 1.000). Suspected manipulation region: pixels (197, 31) to (268, 137). Potentially altered caption tokens: \"Later\" (1.00), \"2004\" (0.97), \"moved\" (0.99), \"backup\" (1.00), \"dancer\" (1.00).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 89.2
+    },
+    {
+      "case_id": "DC05_face_attribute_manip",
+      "description": "Face attribute manipulation (subtle edit, e.g. age/gender).",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\HFGI\\642509-HFGI.jpg",
+      "caption": "A resident looks at the damage caused by a tornado in Lancaster",
+      "verdict": "FAKE",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.93254,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 5e-05,
+        "face_attribute": 0.99997,
+        "text_swap": 1e-05,
+        "text_attribute": 2e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.08645,
+      "bbox_evidence": [
+        205.9,
+        49.6,
+        264.0,
+        123.0
+      ],
+      "token_evidence": null,
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.933 (raw: 1.000). Most likely manipulation type: face attribute edit (probability: 1.000). Suspected manipulation region: pixels (206, 50) to (264, 123).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 86.4
+    },
+    {
+      "case_id": "DC06_text_swap_manip",
+      "description": "Text swap manipulation (caption replaced).",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\origin\\guardian\\0562\\985.jpg",
+      "caption": "Some of the authors spotlit by the British Orange prize Sarah Waters Hilary Mantel Ali Smith Carrie Tiffany and Zadie Smith",
+      "verdict": "FAKE",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.903,
+      "manipulation_score_raw": 0.99999,
+      "manipulation_types": {
+        "face_swap": 2e-05,
+        "face_attribute": 1e-05,
+        "text_swap": 0.99978,
+        "text_attribute": 0.00014
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.91556,
+      "bbox_evidence": null,
+      "token_evidence": [
+        {
+          "token": "authors",
+          "word_index": 3,
+          "prob": 0.972
+        },
+        {
+          "token": "spotlit",
+          "word_index": 4,
+          "prob": 0.9993
+        },
+        {
+          "token": "Orange",
+          "word_index": 8,
+          "prob": 0.94
+        },
+        {
+          "token": "prize",
+          "word_index": 9,
+          "prob": 0.9593
+        },
+        {
+          "token": "Zadie",
+          "word_index": 19,
+          "prob": 0.9952
+        },
+        {
+          "token": "Smith",
+          "word_index": 20,
+          "prob": 0.9859
+        }
+      ],
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.903 (raw: 1.000). Most likely manipulation type: text replacement (probability: 1.000). Potentially altered caption tokens: \"authors\" (0.97), \"spotlit\" (1.00), \"Orange\" (0.94), \"prize\" (0.96), \"Zadie\" (1.00). Image-text consistency check: possible mismatch detected (mismatch score: 0.916).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 85.0
+    },
+    {
+      "case_id": "DC07_ai_generated_honest_caption",
+      "description": "AI-generated image with a neutral/honest caption. Synthetic origin alone should NOT produce FAKE verdict.",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\genimage_a6_v2\\stable_diffusion_v_1_4\\1_fake\\518_sdv4_00153.png",
+      "caption": "A scene from a recent news event.",
+      "verdict": "REAL",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.16126,
+      "manipulation_score_raw": 0.00017,
+      "manipulation_types": {
+        "face_swap": 0.00016,
+        "face_attribute": 5e-05,
+        "text_swap": 1e-05,
+        "text_attribute": 0.0
+      },
+      "synthetic_score_calibrated": 0.97133,
+      "consistency_score_calibrated": 0.99317,
+      "bbox_evidence": null,
+      "token_evidence": null,
+      "explanation": "No significant manipulation signals detected. The content appears authentic based on available evidence. Manipulation probability (calibrated): 0.161 (raw: 0.000). Most likely manipulation type: face replacement (probability: 0.000). The image may be AI-generated (synthetic probability: 0.971). Note: synthetic origin alone does not imply deceptive manipulation of an authentic image. Image-text consistency check: possible mismatch detected (mismatch score: 0.993). Reasons for uncertainty: Image may be AI-generated, but no manipulation of an authentic news image detected. Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation.",
+      "uncertainty_reasons": [
+        "Image may be AI-generated, but no manipulation of an authentic news image detected.",
+        "Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation."
+      ],
+      "processing_time_ms": 100.3
+    },
+    {
+      "case_id": "DC08_natural_image_correct",
+      "description": "Natural (real-camera) image, honest caption. Expected REAL or UNCERTAIN.",
+      "ground_truth": 0,
+      "expected_verdict": "REAL",
+      "image_path": "D:\\VeritasAI\\data\\processed\\genimage_a6_v2\\VQDM\\0_real\\n03627232_7849.JPEG",
+      "caption": "A recent photograph from a news agency.",
+      "verdict": "REAL",
+      "verdict_correct": true,
+      "manipulation_score_calibrated": 0.08605,
+      "manipulation_score_raw": 0.0,
+      "manipulation_types": {
+        "face_swap": 2e-05,
+        "face_attribute": 3e-05,
+        "text_swap": 1e-05,
+        "text_attribute": 0.0
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.97285,
+      "bbox_evidence": null,
+      "token_evidence": null,
+      "explanation": "No significant manipulation signals detected. The content appears authentic based on available evidence. Manipulation probability (calibrated): 0.086 (raw: 0.000). Most likely manipulation type: face attribute edit (probability: 0.000). Image-text consistency check: possible mismatch detected (mismatch score: 0.973). Reasons for uncertainty: Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation.",
+      "uncertainty_reasons": [
+        "Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation."
+      ],
+      "processing_time_ms": 88.2
+    },
+    {
+      "case_id": "DC09_nc_mismatch",
+      "description": "NewsCLIPpings mismatch \u2014 semantically mismatched caption paired with an authentic image. Should NOT be FAKE (no image manipulation).",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\bbc\\0031\\846.jpg",
+      "caption": "Deputy prime minister Nick Clegg right and Ukip leader Nigel Farage debating Britain s future in the EU last week",
+      "verdict": "REAL",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.10078,
+      "manipulation_score_raw": 1e-05,
+      "manipulation_types": {
+        "face_swap": 1e-05,
+        "face_attribute": 1e-05,
+        "text_swap": 0.00024,
+        "text_attribute": 1e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.90421,
+      "bbox_evidence": null,
+      "token_evidence": null,
+      "explanation": "No significant manipulation signals detected. The content appears authentic based on available evidence. Manipulation probability (calibrated): 0.101 (raw: 0.000). Most likely manipulation type: text replacement (probability: 0.000). Image-text consistency check: possible mismatch detected (mismatch score: 0.904). Reasons for uncertainty: Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation.",
+      "uncertainty_reasons": [
+        "Image-text mismatch detected, but manipulation probability is low; this may reflect a contextual inconsistency rather than deliberate manipulation."
+      ],
+      "processing_time_ms": 88.4
+    },
+    {
+      "case_id": "DC10_nc_consistent",
+      "description": "NewsCLIPpings consistent pair. Expected REAL or UNCERTAIN.",
+      "ground_truth": 0,
+      "expected_verdict": "REAL",
+      "image_path": "D:\\VeritasAI\\data\\processed\\newsclippings_subset\\images\\guardian\\0295\\106.jpg",
+      "caption": "Deputy prime minister Nick Clegg right and Ukip leader Nigel Farage debating Britain s future in the EU last week",
+      "verdict": "FAKE",
+      "verdict_correct": false,
+      "manipulation_score_calibrated": 0.91815,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 0.00029,
+        "face_attribute": 0.9997,
+        "text_swap": 1e-05,
+        "text_attribute": 0.0
+      },
+      "synthetic_score_calibrated": 0.94792,
+      "consistency_score_calibrated": 0.34326,
+      "bbox_evidence": [
+        62.2,
+        50.4,
+        95.3,
+        96.3
+      ],
+      "token_evidence": null,
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.918 (raw: 1.000). Most likely manipulation type: face attribute edit (probability: 1.000). Suspected manipulation region: pixels (62, 50) to (95, 96). The image may be AI-generated (synthetic probability: 0.948). Note: synthetic origin alone does not imply deceptive manipulation of an authentic image.",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 87.6
+    },
+    {
+      "case_id": "DC11_pristine_empty_caption",
+      "description": "Pristine image with empty caption. Engine should handle gracefully.",
+      "ground_truth": 0,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\origin\\guardian\\0061\\914.jpg",
+      "caption": "",
+      "verdict": "UNCERTAIN",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.44876,
+      "manipulation_score_raw": 0.25312,
+      "manipulation_types": {
+        "face_swap": 0.41644,
+        "face_attribute": 1e-05,
+        "text_swap": 2e-05,
+        "text_attribute": 1e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.98286,
+      "bbox_evidence": [
+        0.0,
+        0.0,
+        0.1,
+        0.0
+      ],
+      "token_evidence": null,
+      "explanation": "The system cannot reliably determine whether this content is authentic or manipulated. Manipulation probability (calibrated): 0.449 (raw: 0.253). Most likely manipulation type: face replacement (probability: 0.416). Suspected manipulation region: pixels (0, 0) to (0, 0). Image-text consistency check: possible mismatch detected (mismatch score: 0.983). Reasons for uncertainty: Manipulation probability (0.449) falls in the uncertainty band [0.3, 0.74); insufficient confidence for a definitive verdict.",
+      "uncertainty_reasons": [
+        "Manipulation probability (0.449) falls in the uncertainty band [0.3, 0.74); insufficient confidence for a definitive verdict."
+      ],
+      "processing_time_ms": 88.6
+    },
+    {
+      "case_id": "DC12_missing_image",
+      "description": "Non-existent image path. Engine must return UNCERTAIN gracefully.",
+      "ground_truth": null,
+      "expected_verdict": "UNCERTAIN",
+      "image_path": "D:\\VeritasAI\\data\\processed\\nonexistent_image.jpg",
+      "caption": "Some caption.",
+      "verdict": "UNCERTAIN",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": null,
+      "manipulation_score_raw": null,
+      "manipulation_types": null,
+      "synthetic_score_calibrated": null,
+      "consistency_score_calibrated": null,
+      "bbox_evidence": null,
+      "token_evidence": null,
+      "explanation": "The system cannot reliably determine whether this content is authentic or manipulated. Reasons for uncertainty: Image file not found: nonexistent_image.jpg",
+      "uncertainty_reasons": [
+        "Image file not found: nonexistent_image.jpg"
+      ],
+      "processing_time_ms": 0.14730000111740083
+    },
+    {
+      "case_id": "DC13_pristine_fp_risk",
+      "description": "Pristine image \u2014 checking false positive rate on additional sample.",
+      "ground_truth": 0,
+      "expected_verdict": "REAL",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\origin\\usa_today\\0511\\217.jpg",
+      "caption": "Texas Gov George W Bush left the Republican presidential candidate watches elections returns with his father former president George HW Bush on Nov 7 2000 in Austin Texas",
+      "verdict": "UNCERTAIN",
+      "verdict_correct": false,
+      "manipulation_score_calibrated": 0.76515,
+      "manipulation_score_raw": 0.998,
+      "manipulation_types": {
+        "face_swap": 8e-05,
+        "face_attribute": 0.99638,
+        "text_swap": 1e-05,
+        "text_attribute": 0.0
+      },
+      "synthetic_score_calibrated": 0.00277,
+      "consistency_score_calibrated": 0.25759,
+      "bbox_evidence": [
+        98.8,
+        39.2,
+        161.7,
+        123.4
+      ],
+      "token_evidence": null,
+      "explanation": "The system cannot reliably determine whether this content is authentic or manipulated. Manipulation probability (calibrated): 0.765 (raw: 0.998). Most likely manipulation type: face attribute edit (probability: 0.996). Suspected manipulation region: pixels (99, 39) to (162, 123). Reasons for uncertainty: Borderline manipulation probability (0.765) alongside low synthetic and consistency signals; abstaining to avoid false positives or compression artifacts.",
+      "uncertainty_reasons": [
+        "Borderline manipulation probability (0.765) alongside low synthetic and consistency signals; abstaining to avoid false positives or compression artifacts."
+      ],
+      "processing_time_ms": 123.3
+    },
+    {
+      "case_id": "DC14_face_swap_second",
+      "description": "Second face-swap sample to check consistency of FAKE detection.",
+      "ground_truth": 1,
+      "expected_verdict": "FAKE",
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\simswap\\499483-037197-simswap.jpg",
+      "caption": "Staging an entrance Judd Apatow on the set of The 40YearOld Virgin in 2005",
+      "verdict": "FAKE",
+      "verdict_correct": true,
+      "manipulation_score_calibrated": 0.92376,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 0.99984,
+        "face_attribute": 0.00022,
+        "text_swap": 0.00023,
+        "text_attribute": 1e-05
+      },
+      "synthetic_score_calibrated": 0.00257,
+      "consistency_score_calibrated": 0.29191,
+      "bbox_evidence": [
+        161.5,
+        0.0,
+        242.1,
+        87.1
+      ],
+      "token_evidence": null,
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.924 (raw: 1.000). Most likely manipulation type: face replacement (probability: 1.000). Suspected manipulation region: pixels (162, 0) to (242, 87).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 92.2
+    },
+    {
+      "case_id": "DC15_combined_fa_ts",
+      "description": "Combined face_attribute + text_swap manipulation.",
+      "ground_truth": 1,
+      "expected_verdict": null,
+      "image_path": "D:\\VeritasAI\\data\\processed\\dgm4_subset\\DGM4\\manipulation\\HFGI\\325734-HFGI.jpg",
+      "caption": "Mulberry which Cara Delevingne has designed a range for has taken on apprentices since 2006",
+      "verdict": "FAKE",
+      "verdict_correct": null,
+      "manipulation_score_calibrated": 0.92376,
+      "manipulation_score_raw": 1.0,
+      "manipulation_types": {
+        "face_swap": 3e-05,
+        "face_attribute": 0.99992,
+        "text_swap": 0.99979,
+        "text_attribute": 1e-05
+      },
+      "synthetic_score_calibrated": 0.30683,
+      "consistency_score_calibrated": 0.90194,
+      "bbox_evidence": [
+        112.7,
+        44.8,
+        174.9,
+        148.3
+      ],
+      "token_evidence": [
+        {
+          "token": "Mulberry",
+          "word_index": 0,
+          "prob": 0.9849
+        },
+        {
+          "token": "has",
+          "word_index": 4,
+          "prob": 0.9976
+        },
+        {
+          "token": "designed",
+          "word_index": 5,
+          "prob": 0.9979
+        },
+        {
+          "token": "a",
+          "word_index": 6,
+          "prob": 0.9978
+        },
+        {
+          "token": "range",
+          "word_index": 7,
+          "prob": 0.9991
+        },
+        {
+          "token": "has",
+          "word_index": 9,
+          "prob": 0.998
+        },
+        {
+          "token": "taken",
+          "word_index": 10,
+          "prob": 0.9958
+        },
+        {
+          "token": "apprentices",
+          "word_index": 12,
+          "prob": 0.9988
+        },
+        {
+          "token": "2006",
+          "word_index": 14,
+          "prob": 0.9933
+        }
+      ],
+      "explanation": "This content shows strong evidence of digital manipulation. Manipulation probability (calibrated): 0.924 (raw: 1.000). Most likely manipulation type: face attribute edit (probability: 1.000). Suspected manipulation region: pixels (113, 45) to (175, 148). Potentially altered caption tokens: \"Mulberry\" (0.98), \"has\" (1.00), \"designed\" (1.00), \"a\" (1.00), \"range\" (1.00). Image-text consistency check: possible mismatch detected (mismatch score: 0.902).",
+      "uncertainty_reasons": [],
+      "processing_time_ms": 82.9
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "procedure": "Deterministic group-disjoint stratified sample from dgm4_val_dgm4_v1.csv (seed=42)",
+  "hammer_training_overlap": 0,
+  "note_on_original_dgm4_cal_clean_v1": "497/497 rows overlap HAMMER official metadata/train.json; not used for HAMMER calibration",
+  "note_on_val_data": "dgm4_val_dgm4_v1.csv is from metadata/val.json and was used for HAMMER checkpoint selection by original authors; documented as development evaluation data only",
+  "dgm4_hammer_cal_v1": {
+    "path": "D:\\VeritasAI\\data\\manifests\\dgm4_hammer_cal_v1.csv",
+    "rows": 400,
+    "groups": 400,
+    "sha256": "cbbce3e034aebe45c54b75f2b517cf812bc502ebd929205ed100292bbddac57e",
+    "category_distribution": {
+      "face_attribute": 72,
+      "face_attribute&text_attribute": 9,
+      "face_attribute&text_swap": 17,
+      "face_swap": 87,
+      "face_swap&text_attribute": 10,
+      "face_swap&text_swap": 21,
+      "orig": 135,
+      "text_attribute": 15,
+      "text_swap": 34
+    },
+    "test_group_overlap": 0
+  },
+  "dgm4_hammer_dev_v1": {
+    "path": "D:\\VeritasAI\\data\\manifests\\dgm4_hammer_dev_v1.csv",
+    "rows": 1850,
+    "groups": 1808,
+    "sha256": "43e6c9224d0a82e7eb4413f158b3eab19b98be47029e5733a0dae48ddd23c259"
+  },
+  "nc_cal_partition": {
+    "path": "data/manifests/newsclippings_cal_v1.csv",
+    "rows": 347,
+    "usage": "C0_cosine_lr calibration"
+  },
+  "genimage_cal_partition": {
+    "path": "data/manifests/genimage_a6_cal_v2.csv",
+    "rows": 360,
+    "usage": "A6_Syn_MLP_128_NormCLIP calibration"
+  }
+}

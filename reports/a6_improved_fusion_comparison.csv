@@ -1,0 +1,6 @@
+model,accuracy,balanced_accuracy,macro_f1,roc_auc,pr_auc,orig_recall,orig_fp_rate,manip_recall,donor_disjoint_macro_f1,n_params,train_sec
+A6_M1_linear_3841_clip_deberta,0.6884,0.7229,0.6831,0.7866,0.8902,0.8287,0.1713,0.617,0.6842,3842,6.582
+A6_M1_mlp_128_clip_deberta,0.6991,0.7335,0.6937,0.7968,0.896,0.8393,0.1607,0.6278,0.6957,491905,24.884
+A6_M1_mlp_256_64_clip_deberta,0.7027,0.7407,0.698,0.7982,0.8978,0.8577,0.1423,0.6237,0.6992,1000065,35.389
+A6_M2_decision_clip_deberta_oof,0.6751,0.6996,0.6674,0.7771,0.8761,0.7747,0.2253,0.6244,0.6684,6,35.104
+A6_M2_meta_mlp16_clip_deberta_oof,0.6916,0.7239,0.6857,0.7987,0.8904,0.8235,0.1765,0.6244,0.6868,113,46.688

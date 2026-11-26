@@ -1,0 +1,74 @@
+{
+  "model_id": "openai/clip-vit-large-patch14",
+  "cache_dir": "D:\\VeritasAI\\data\\cache\\hf",
+  "device": "cuda:0",
+  "precision": "fp16",
+  "total_params": 427616513,
+  "trainable_params": 0,
+  "load_seconds": 7.186,
+  "model_loaded_allocated_mb": 871.88,
+  "max_tested_safe_batch_size": 64,
+  "recommended_batch_size": 32,
+  "batches": [
+    {
+      "batch_size": 1,
+      "status": "PASS",
+      "image_sec": 0.0579,
+      "images_per_sec": 17.28,
+      "text_sec": 0.0173,
+      "texts_per_sec": 57.86,
+      "peak_allocated_mb": 881.54,
+      "peak_reserved_mb": 905.97
+    },
+    {
+      "batch_size": 4,
+      "status": "PASS",
+      "image_sec": 0.1419,
+      "images_per_sec": 28.19,
+      "text_sec": 0.0181,
+      "texts_per_sec": 221.29,
+      "peak_allocated_mb": 906.81,
+      "peak_reserved_mb": 922.75
+    },
+    {
+      "batch_size": 8,
+      "status": "PASS",
+      "image_sec": 0.231,
+      "images_per_sec": 34.64,
+      "text_sec": 0.0229,
+      "texts_per_sec": 349.46,
+      "peak_allocated_mb": 942.34,
+      "peak_reserved_mb": 981.47
+    },
+    {
+      "batch_size": 16,
+      "status": "PASS",
+      "image_sec": 0.3161,
+      "images_per_sec": 50.61,
+      "text_sec": 0.0201,
+      "texts_per_sec": 795.52,
+      "peak_allocated_mb": 1011.57,
+      "peak_reserved_mb": 1077.94
+    },
+    {
+      "batch_size": 32,
+      "status": "PASS",
+      "image_sec": 0.59,
+      "images_per_sec": 54.23,
+      "text_sec": 0.0191,
+      "texts_per_sec": 1679.62,
+      "peak_allocated_mb": 1151.22,
+      "peak_reserved_mb": 1272.97
+    },
+    {
+      "batch_size": 64,
+      "status": "PASS",
+      "image_sec": 1.274,
+      "images_per_sec": 50.23,
+      "text_sec": 0.0267,
+      "texts_per_sec": 2401.49,
+      "peak_allocated_mb": 1430.54,
+      "peak_reserved_mb": 1610.61
+    }
+  ]
+}

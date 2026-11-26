@@ -1,0 +1,9 @@
+generator,total,real_count,synthetic_count,real_formats,fake_formats,real_median_wh,fake_median_wh,sub_224_count
+ADM,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x375,256x256,1
+BigGAN,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x399,128x128,150
+Midjourney,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x375,1024x1024,3
+VQDM,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x375,256x256,2
+glide,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x376,256x256,1
+stable_diffusion_v_1_4,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x375,512x512,3
+stable_diffusion_v_1_5,300,150,150,"{""JPEG"": 150}","{""PNG"": 150}",500x383,512x512,2
+wukong,296,150,146,"{""JPEG"": 150}","{""PNG"": 146}",500x375,512x512,2

@@ -1,0 +1,73 @@
+{
+  "phase": "A7",
+  "purpose": "Phase A6 evaluation consistency audit and corrections prior to Stage B calibration",
+  "genimage_unseen_split_verification": {
+    "val_unseen_manifest": "data/manifests/genimage_a6_val_unseen_v2.csv",
+    "val_unseen_rows": 1040,
+    "test_unseen_manifest": "data/manifests/genimage_a6_test_unseen_v2.csv",
+    "test_unseen_rows": 1040,
+    "sha256_overlap": 0,
+    "id_overlap": 0,
+    "dev_cache_file": "data/cache/embeddings/genimage_a6_v2_dev_features.npz",
+    "dev_cache_contains_only_train_val_keys": true,
+    "test_unseen_remained_locked_and_untouched": true
+  },
+  "before_after_baseline_clarification": {
+    "issue": "Phase A6 comparison notes occasionally referenced Stage A baseline metrics across both M1_ref_256_64_unscaled (selected by Macro F1) and M1_reg_128_32_scaled (selected by Balanced Accuracy) without consistently distinguishing the two checkpoints.",
+    "clarified_stage_a_dgm4_val_baselines_n2250": {
+      "M1_ref_256_64_unscaled": {
+        "selection_criterion": "Macro F1 lead",
+        "accuracy": 0.6964,
+        "balanced_accuracy": 0.6846,
+        "macro_f1": 0.6746,
+        "roc_auc": 0.756,
+        "pristine_recall": 0.6482
+      },
+      "M1_reg_128_32_scaled": {
+        "selection_criterion": "Balanced Accuracy lead",
+        "accuracy": 0.6738,
+        "balanced_accuracy": 0.6989,
+        "macro_f1": 0.6662,
+        "roc_auc": 0.7577,
+        "pristine_recall": 0.776
+      }
+    },
+    "a6_dgm4_val_reference_n2250": {
+      "A6_M1_mlp_256_64_clip_deberta": {
+        "accuracy": 0.7027,
+        "balanced_accuracy": 0.7407,
+        "macro_f1": 0.698,
+        "roc_auc": 0.7982,
+        "pristine_recall": 0.8577
+      },
+      "A6_M2_meta_mlp16_clip_deberta_oof": {
+        "accuracy": 0.6916,
+        "balanced_accuracy": 0.7239,
+        "macro_f1": 0.6857,
+        "roc_auc": 0.7987,
+        "pristine_recall": 0.8235
+      }
+    }
+  },
+  "a6_synthetic_detector_blur_and_resize_degradation": {
+    "model": "A6_Syn_MLP_128_NormCLIP",
+    "limitation_summary": "While A6_Syn_MLP_128_NormCLIP achieves strong accuracy and ROC-AUC on raw and JPEG-recompressed GenImage validation splits, natural-image specificity degrades sharply under Gaussian blur (blur1) and downscaling (resize224), causing natural blurred/low-detail photos to be frequently flagged as AI-generated.",
+    "observed_metrics": {
+      "val_seen_n726": {
+        "raw": {"accuracy": 0.9614, "roc_auc": 0.9939, "natural_specificity": 0.9379, "ai_recall": 0.9839},
+        "qf96": {"accuracy": 0.9421, "roc_auc": 0.9847, "natural_specificity": 0.9181, "ai_recall": 0.9651},
+        "qf70": {"accuracy": 0.905, "roc_auc": 0.9726, "natural_specificity": 0.9294, "ai_recall": 0.8817},
+        "resize224": {"accuracy": 0.8402, "roc_auc": 0.9565, "natural_specificity": 0.6893, "ai_recall": 0.9839},
+        "blur1": {"accuracy": 0.6901, "roc_auc": 0.8813, "natural_specificity": 0.3672, "ai_recall": 0.9973}
+      },
+      "val_unseen_n1040": {
+        "raw": {"accuracy": 0.9404, "roc_auc": 0.9872, "natural_specificity": 0.9423, "ai_recall": 0.9385},
+        "qf96": {"accuracy": 0.899, "roc_auc": 0.9704, "natural_specificity": 0.9231, "ai_recall": 0.875},
+        "qf70": {"accuracy": 0.8577, "roc_auc": 0.9553, "natural_specificity": 0.9365, "ai_recall": 0.7788},
+        "resize224": {"accuracy": 0.8192, "roc_auc": 0.9273, "natural_specificity": 0.6981, "ai_recall": 0.9404},
+        "blur1": {"accuracy": 0.6192, "roc_auc": 0.7773, "natural_specificity": 0.275, "ai_recall": 0.9635}
+      }
+    },
+    "practical_implication": "A6_Syn_MLP_128_NormCLIP is retained in the simplified architecture subject to Stage B reliability validation and calibration; high AI probability on heavily blurred or soft-focus natural photos must be treated cautiously."
+  }
+}

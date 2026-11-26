@@ -1,0 +1,36 @@
+{
+  "runtime_environment": {
+    "os_platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.10",
+    "is_colab": false,
+    "cpu_count": 16,
+    "system_ram_gb": 16.0,
+    "torch_version": "2.6.0+cu124",
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_vram_gb": 6.44
+  },
+  "nvidia_smi": {
+    "available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "driver_version": "555.97",
+    "memory_total_mib": 6141,
+    "memory_free_mib": 4417,
+    "memory_used_mib": 1505,
+    "raw_nvidia_smi": "Wed Nov 25 10:11:43 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 555.97                 Driver Version: 555.97         CUDA Version: 12.5     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4050 ...  WDDM  |   00000000:01:00.0  On |                  N/A |\n| N/A   61C    P4              9W /   55W |    1505MiB /   6141MiB |      8%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A      3004    C+G   ...t.LockApp_cw5n1h2txyewy\\LockApp.exe      N/A      |\n|    0   N/A  N/A      7404    C+G   ...rograms\\antigravity\\Antigravity.exe      N/A      |\n|    0   N/A  N/A      8384    C+G   C:\\Windows\\explorer.exe                     N/A      |\n|    0   N/A  N/A      9628    C+G   ...cw5n1h2txyewy\\CrossDeviceResume.exe      N/A      |\n|    0   N/A  N/A     10008    C+G   C:\\Windows\\System32\\ShellHost.exe           N/A      |\n|    0   N/A  N/A     12304    C+G   ...n\\NVIDIA app\\CEF\\NVIDIA Overlay.exe      N/A      |\n|    0   N/A  N/A     12316    C+G   ...2txyewy\\StartMenuExperienceHost.exe      N/A      |\n|    0   N/A  N/A     13288    C+G   ...nt.CBS_cw5n1h2txyewy\\SearchHost.exe      N/A      |\n|    0   N/A  N/A     14280    C+G   ...oogle\\Chrome\\Application\\chrome.exe      N/A      |\n|    0   N/A  N/A     15304    C+G   ...on\\158.0.4370.33\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A     15468    C+G   ...n\\NVIDIA app\\CEF\\NVIDIA Overlay.exe      N/A      |\n|    0   N/A  N/A     16504    C+G   ...Cloudflare WARP\\Cloudflare WARP.exe      N/A      |\n|    0   N/A  N/A     17256    C+G   ...ekyb3d8bbwe\\PhoneExperienceHost.exe      N/A      |\n|    0   N/A  N/A     18216    C+G   ...CBS_cw5n1h2txyewy\\TextInputHost.exe      N/A      |\n|    0   N/A  N/A     18720    C+G   ...64__cv1g1gvanyjgm\\WhatsApp.Root.exe      N/A      |\n|    0   N/A  N/A     20384    C+G   ...on\\158.0.4370.33\\msedgewebview2.exe      N/A      |\n|    0   N/A  N/A     20516    C+G   ...2nqsd0c76g0\\app\\ChatGPT Classic.exe      N/A      |\n|    0   N/A  N/A     21548    C+G   ...oogle\\Chrome\\Application\\chrome.exe      N/A      |\n|    0   N/A  N/A     23588    C+G   ...siveControlPanel\\SystemSettings.exe      N/A      |\n|    0   N/A  N/A     24976    C+G   ...s\\System32\\ApplicationFrameHost.exe      N/A      |\n|    0   N/A  N/A     25128    C+G   ...rograms\\antigravity\\Antigravity.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n"
+  },
+  "cuda_tensor_test": {
+    "executed": true,
+    "tensor_device": "cuda:0",
+    "tensor_shape": [
+      2048,
+      2048
+    ],
+    "checksum": 0.019808,
+    "matmul_ms": 283.157,
+    "cuda_free_gb": 5.322,
+    "cuda_total_gb": 6.439,
+    "peak_allocated_mb": 50.46
+  }
+}

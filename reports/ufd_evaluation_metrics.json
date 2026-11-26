@@ -1,0 +1,773 @@
+{
+  "ufd_weights": "checkpoints/ufd_fc_weights.pth",
+  "clip_backbone": "openai/clip-vit-large-patch14",
+  "official_threshold_0_5_raw": {
+    "n_samples": 2396,
+    "accuracy": 0.6891,
+    "balanced_accuracy": 0.6886,
+    "macro_f1": 0.6601,
+    "precision_macro": 0.7851,
+    "recall_macro": 0.6886,
+    "roc_auc": 0.8745,
+    "pr_auc": 0.8806,
+    "per_class": {
+      "0_orig": {
+        "precision": 0.6201,
+        "recall": 0.9792,
+        "f1": 0.7593,
+        "support": 1200
+      },
+      "1_manipulated": {
+        "precision": 0.9501,
+        "recall": 0.398,
+        "f1": 0.561,
+        "support": 1196
+      }
+    },
+    "confusion_matrix": [
+      [
+        1175,
+        25
+      ],
+      [
+        720,
+        476
+      ]
+    ],
+    "roc_auc_ci95": [
+      0.8607,
+      0.8874
+    ],
+    "pr_auc_ci95": [
+      0.864,
+      0.8957
+    ],
+    "real_fp_rate": 0.0208,
+    "synthetic_fn_rate": 0.602
+  },
+  "disjoint_threshold_analysis": {
+    "dev_half_selected_threshold": 0.1,
+    "eval_half_official_0_5": {
+      "n_samples": 1198,
+      "accuracy": 0.6836,
+      "balanced_accuracy": 0.6741,
+      "macro_f1": 0.6468,
+      "precision_macro": 0.7793,
+      "recall_macro": 0.6741,
+      "roc_auc": 0.8687,
+      "pr_auc": 0.864,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.6236,
+          "recall": 0.9757,
+          "f1": 0.7609,
+          "support": 618
+        },
+        "1_manipulated": {
+          "precision": 0.9351,
+          "recall": 0.3724,
+          "f1": 0.5327,
+          "support": 580
+        }
+      },
+      "confusion_matrix": [
+        [
+          603,
+          15
+        ],
+        [
+          364,
+          216
+        ]
+      ]
+    },
+    "eval_half_dev_threshold": {
+      "n_samples": 1198,
+      "accuracy": 0.7588,
+      "balanced_accuracy": 0.7536,
+      "macro_f1": 0.7499,
+      "precision_macro": 0.7873,
+      "recall_macro": 0.7536,
+      "roc_auc": 0.8687,
+      "pr_auc": 0.864,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.7043,
+          "recall": 0.9175,
+          "f1": 0.7969,
+          "support": 618
+        },
+        "1_manipulated": {
+          "precision": 0.8702,
+          "recall": 0.5897,
+          "f1": 0.703,
+          "support": 580
+        }
+      },
+      "confusion_matrix": [
+        [
+          567,
+          51
+        ],
+        [
+          238,
+          342
+        ]
+      ]
+    }
+  },
+  "size_matched_256_600_control": {
+    "support": 1988,
+    "real_support": 1092,
+    "fake_support": 896,
+    "raw_metrics": {
+      "n_samples": 1988,
+      "accuracy": 0.7062,
+      "balanced_accuracy": 0.6762,
+      "macro_f1": 0.6593,
+      "precision_macro": 0.7981,
+      "recall_macro": 0.6762,
+      "roc_auc": 0.8877,
+      "pr_auc": 0.869,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.6554,
+          "recall": 0.9808,
+          "f1": 0.7858,
+          "support": 1092
+        },
+        "1_manipulated": {
+          "precision": 0.9407,
+          "recall": 0.3717,
+          "f1": 0.5328,
+          "support": 896
+        }
+      },
+      "confusion_matrix": [
+        [
+          1071,
+          21
+        ],
+        [
+          563,
+          333
+        ]
+      ]
+    },
+    "qf96_aligned_metrics": {
+      "n_samples": 1988,
+      "accuracy": 0.6479,
+      "balanced_accuracy": 0.6107,
+      "macro_f1": 0.5645,
+      "precision_macro": 0.7762,
+      "recall_macro": 0.6107,
+      "roc_auc": 0.8458,
+      "pr_auc": 0.8187,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.611,
+          "recall": 0.9881,
+          "f1": 0.7551,
+          "support": 1092
+        },
+        "1_manipulated": {
+          "precision": 0.9414,
+          "recall": 0.2333,
+          "f1": 0.3739,
+          "support": 896
+        }
+      },
+      "confusion_matrix": [
+        [
+          1079,
+          13
+        ],
+        [
+          687,
+          209
+        ]
+      ]
+    },
+    "limitation_note": "Aligning JPEG QF=96 and filtering to 256-600px mitigates format/compression and extreme size shortcuts, but does not fully reproduce UnbiasedGenImage because exact ImageNet semantic class matching and original QF=96 filtering require the 500GB full corpus."
+  },
+  "sub_224_analysis": {
+    "support": 164,
+    "real_count": 14,
+    "fake_count": 150,
+    "mean_prob": 0.667,
+    "accuracy_at_0_5": 0.7622
+  },
+  "per_generator": [
+    {
+      "generator": "ADM",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.54,
+      "balanced_accuracy": 0.54,
+      "macro_f1": 0.4296,
+      "roc_auc": 0.7875,
+      "pr_auc": 0.7525,
+      "real_recall": 0.98,
+      "real_fp_rate": 0.02,
+      "fake_recall": 0.1,
+      "fake_fn_rate": 0.9
+    },
+    {
+      "generator": "BigGAN",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.8567,
+      "balanced_accuracy": 0.8567,
+      "macro_f1": 0.8547,
+      "roc_auc": 0.9666,
+      "pr_auc": 0.9656,
+      "real_recall": 0.9733,
+      "real_fp_rate": 0.0267,
+      "fake_recall": 0.74,
+      "fake_fn_rate": 0.26
+    },
+    {
+      "generator": "Midjourney",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.58,
+      "balanced_accuracy": 0.58,
+      "macro_f1": 0.5148,
+      "roc_auc": 0.7459,
+      "pr_auc": 0.7519,
+      "real_recall": 0.9467,
+      "real_fp_rate": 0.0533,
+      "fake_recall": 0.2133,
+      "fake_fn_rate": 0.7867
+    },
+    {
+      "generator": "VQDM",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.8167,
+      "balanced_accuracy": 0.8167,
+      "macro_f1": 0.8108,
+      "roc_auc": 0.9595,
+      "pr_auc": 0.9611,
+      "real_recall": 0.9933,
+      "real_fp_rate": 0.0067,
+      "fake_recall": 0.64,
+      "fake_fn_rate": 0.36
+    },
+    {
+      "generator": "glide",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.6633,
+      "balanced_accuracy": 0.6633,
+      "macro_f1": 0.6275,
+      "roc_auc": 0.8747,
+      "pr_auc": 0.8688,
+      "real_recall": 0.9733,
+      "real_fp_rate": 0.0267,
+      "fake_recall": 0.3533,
+      "fake_fn_rate": 0.6467
+    },
+    {
+      "generator": "stable_diffusion_v_1_4",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.6333,
+      "balanced_accuracy": 0.6333,
+      "macro_f1": 0.5787,
+      "roc_auc": 0.8572,
+      "pr_auc": 0.8629,
+      "real_recall": 0.9933,
+      "real_fp_rate": 0.0067,
+      "fake_recall": 0.2733,
+      "fake_fn_rate": 0.7267
+    },
+    {
+      "generator": "stable_diffusion_v_1_5",
+      "support": 300,
+      "real_support": 150,
+      "fake_support": 150,
+      "accuracy": 0.7233,
+      "balanced_accuracy": 0.7233,
+      "macro_f1": 0.7027,
+      "roc_auc": 0.8939,
+      "pr_auc": 0.9047,
+      "real_recall": 0.9867,
+      "real_fp_rate": 0.0133,
+      "fake_recall": 0.46,
+      "fake_fn_rate": 0.54
+    },
+    {
+      "generator": "wukong",
+      "support": 296,
+      "real_support": 150,
+      "fake_support": 146,
+      "accuracy": 0.6993,
+      "balanced_accuracy": 0.6954,
+      "macro_f1": 0.6694,
+      "roc_auc": 0.9165,
+      "pr_auc": 0.9131,
+      "real_recall": 0.9867,
+      "real_fp_rate": 0.0133,
+      "fake_recall": 0.4041,
+      "fake_fn_rate": 0.5959
+    }
+  ],
+  "robustness": {
+    "raw_original": {
+      "description": "Original unperturbed GenImage images with official UFD CenterCrop(224)",
+      "n_samples": 2396,
+      "accuracy": 0.6891,
+      "balanced_accuracy": 0.6886,
+      "macro_f1": 0.6601,
+      "precision_macro": 0.7851,
+      "recall_macro": 0.6886,
+      "roc_auc": 0.8745,
+      "pr_auc": 0.8806,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.6201,
+          "recall": 0.9792,
+          "f1": 0.7593,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.9501,
+          "recall": 0.398,
+          "f1": 0.561,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1175,
+          25
+        ],
+        [
+          720,
+          476
+        ]
+      ],
+      "roc_auc_ci95": [
+        0.8607,
+        0.8874
+      ],
+      "pr_auc_ci95": [
+        0.864,
+        0.8957
+      ],
+      "real_fp_rate": 0.0208,
+      "synthetic_fn_rate": 0.602,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 42.222,
+        "images_per_sec": 56.75,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1243.61
+      }
+    },
+    "jpeg_qf96_unbiased_aligned": {
+      "description": "Both real and fake aligned to JPEG QF=96 (UnbiasedGenImage QF alignment control)",
+      "n_samples": 2396,
+      "accuracy": 0.6306,
+      "balanced_accuracy": 0.63,
+      "macro_f1": 0.5762,
+      "precision_macro": 0.7663,
+      "recall_macro": 0.63,
+      "roc_auc": 0.8405,
+      "pr_auc": 0.8443,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5766,
+          "recall": 0.9875,
+          "f1": 0.7281,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.956,
+          "recall": 0.2726,
+          "f1": 0.4242,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1185,
+          15
+        ],
+        [
+          870,
+          326
+        ]
+      ],
+      "real_fp_rate": 0.0125,
+      "synthetic_fn_rate": 0.7274,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 51.031,
+        "images_per_sec": 46.95,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "jpeg_qf90": {
+      "description": "JPEG recompression QF=90",
+      "n_samples": 2396,
+      "accuracy": 0.6089,
+      "balanced_accuracy": 0.6083,
+      "macro_f1": 0.5442,
+      "precision_macro": 0.7493,
+      "recall_macro": 0.6083,
+      "roc_auc": 0.8276,
+      "pr_auc": 0.8289,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5626,
+          "recall": 0.9842,
+          "f1": 0.716,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.936,
+          "recall": 0.2324,
+          "f1": 0.3724,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1181,
+          19
+        ],
+        [
+          918,
+          278
+        ]
+      ],
+      "real_fp_rate": 0.0158,
+      "synthetic_fn_rate": 0.7676,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 52.301,
+        "images_per_sec": 45.81,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "jpeg_qf70": {
+      "description": "JPEG recompression QF=70",
+      "n_samples": 2396,
+      "accuracy": 0.6114,
+      "balanced_accuracy": 0.6108,
+      "macro_f1": 0.5538,
+      "precision_macro": 0.7281,
+      "recall_macro": 0.6108,
+      "roc_auc": 0.7926,
+      "pr_auc": 0.7937,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5654,
+          "recall": 0.9692,
+          "f1": 0.7142,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.8909,
+          "recall": 0.2525,
+          "f1": 0.3935,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1163,
+          37
+        ],
+        [
+          894,
+          302
+        ]
+      ],
+      "real_fp_rate": 0.0308,
+      "synthetic_fn_rate": 0.7475,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 50.557,
+        "images_per_sec": 47.39,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "jpeg_qf50": {
+      "description": "JPEG recompression QF=50",
+      "n_samples": 2396,
+      "accuracy": 0.5939,
+      "balanced_accuracy": 0.5933,
+      "macro_f1": 0.534,
+      "precision_macro": 0.6911,
+      "recall_macro": 0.5933,
+      "roc_auc": 0.7398,
+      "pr_auc": 0.737,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5552,
+          "recall": 0.9508,
+          "f1": 0.7011,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.827,
+          "recall": 0.2358,
+          "f1": 0.3669,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1141,
+          59
+        ],
+        [
+          914,
+          282
+        ]
+      ],
+      "real_fp_rate": 0.0492,
+      "synthetic_fn_rate": 0.7642,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 50.538,
+        "images_per_sec": 47.41,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "resize_shortest_256": {
+      "description": "Bicubic resize shortest edge=256 before CenterCrop(224)",
+      "n_samples": 2396,
+      "accuracy": 0.6227,
+      "balanced_accuracy": 0.6221,
+      "macro_f1": 0.5623,
+      "precision_macro": 0.771,
+      "recall_macro": 0.6221,
+      "roc_auc": 0.8044,
+      "pr_auc": 0.8289,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5709,
+          "recall": 0.9925,
+          "f1": 0.7249,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.971,
+          "recall": 0.2517,
+          "f1": 0.3997,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1191,
+          9
+        ],
+        [
+          895,
+          301
+        ]
+      ],
+      "real_fp_rate": 0.0075,
+      "synthetic_fn_rate": 0.7483,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 52.69,
+        "images_per_sec": 45.47,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "resize_224_square": {
+      "description": "Bicubic resize directly to 224x224 before CenterCrop(224)",
+      "n_samples": 2396,
+      "accuracy": 0.626,
+      "balanced_accuracy": 0.6254,
+      "macro_f1": 0.5696,
+      "precision_macro": 0.7627,
+      "recall_macro": 0.6254,
+      "roc_auc": 0.792,
+      "pr_auc": 0.8146,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5736,
+          "recall": 0.9867,
+          "f1": 0.7255,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.9518,
+          "recall": 0.2642,
+          "f1": 0.4136,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1184,
+          16
+        ],
+        [
+          880,
+          316
+        ]
+      ],
+      "real_fp_rate": 0.0133,
+      "synthetic_fn_rate": 0.7358,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 52.391,
+        "images_per_sec": 45.73,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "gaussian_blur_sigma1": {
+      "description": "Gaussian blur sigma=1.0",
+      "n_samples": 2396,
+      "accuracy": 0.6198,
+      "balanced_accuracy": 0.6192,
+      "macro_f1": 0.5686,
+      "precision_macro": 0.7257,
+      "recall_macro": 0.6192,
+      "roc_auc": 0.7819,
+      "pr_auc": 0.7857,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.5715,
+          "recall": 0.9625,
+          "f1": 0.7172,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.88,
+          "recall": 0.2759,
+          "f1": 0.4201,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1155,
+          45
+        ],
+        [
+          866,
+          330
+        ]
+      ],
+      "real_fp_rate": 0.0375,
+      "synthetic_fn_rate": 0.7241,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 72.561,
+        "images_per_sec": 33.02,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "gaussian_blur_sigma2": {
+      "description": "Gaussian blur sigma=2.0",
+      "n_samples": 2396,
+      "accuracy": 0.6273,
+      "balanced_accuracy": 0.6269,
+      "macro_f1": 0.6016,
+      "precision_macro": 0.6707,
+      "recall_macro": 0.6269,
+      "roc_auc": 0.7076,
+      "pr_auc": 0.6998,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.585,
+          "recall": 0.88,
+          "f1": 0.7028,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.7563,
+          "recall": 0.3737,
+          "f1": 0.5003,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1056,
+          144
+        ],
+        [
+          749,
+          447
+        ]
+      ],
+      "real_fp_rate": 0.12,
+      "synthetic_fn_rate": 0.6263,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 73.002,
+        "images_per_sec": 32.82,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    },
+    "off_center_crop_224": {
+      "description": "Top-left 224x224 crop instead of CenterCrop(224)",
+      "n_samples": 2396,
+      "accuracy": 0.7024,
+      "balanced_accuracy": 0.702,
+      "macro_f1": 0.6822,
+      "precision_macro": 0.7705,
+      "recall_macro": 0.702,
+      "roc_auc": 0.8781,
+      "pr_auc": 0.8713,
+      "per_class": {
+        "0_orig": {
+          "precision": 0.6352,
+          "recall": 0.9533,
+          "f1": 0.7624,
+          "support": 1200
+        },
+        "1_manipulated": {
+          "precision": 0.9059,
+          "recall": 0.4507,
+          "f1": 0.6019,
+          "support": 1196
+        }
+      },
+      "confusion_matrix": [
+        [
+          1144,
+          56
+        ],
+        [
+          657,
+          539
+        ]
+      ],
+      "real_fp_rate": 0.0467,
+      "synthetic_fn_rate": 0.5493,
+      "timing": {
+        "num_images": 2396,
+        "elapsed_sec": 45.887,
+        "images_per_sec": 52.22,
+        "peak_allocated_mb": 1152.48,
+        "peak_reserved_mb": 1235.22
+      }
+    }
+  },
+  "modern_generator_limitation": "GenImage covers 8 generators from 2021-2023 (ADM, BigGAN, GLIDE, VQDM, SD v1.4, SD v1.5, Midjourney v5-era, Wukong); it does not include newer 2024-2026 generators (e.g., Flux, SD3, Midjourney v6+, Sora/Imagen3), so generalization to unreleased generators is not claimed."
+}

@@ -1,0 +1,73 @@
+{
+  "weights_path": "D:\\VeritasAI\\checkpoints\\ufd_fc_weights.pth",
+  "weight_shape": [
+    1,
+    768
+  ],
+  "bias_value": -0.5167,
+  "label_ordering": {
+    "0": "real",
+    "1": "fake_synthetic"
+  },
+  "uses_unnormalized_clip_features": true,
+  "preprocessing_comparison": {
+    "ufd_official_centercrop224": {
+      "raw_feature_l2_norms": [
+        17.9863,
+        17.3153,
+        16.8796,
+        16.6295
+      ],
+      "logits": [
+        -0.030415,
+        0.817312,
+        0.931023,
+        1.793773
+      ],
+      "probs_synthetic": [
+        0.492397,
+        0.693665,
+        0.717283,
+        0.857389
+      ]
+    },
+    "clip_processor_resize_and_centercrop224": {
+      "raw_feature_l2_norms": [
+        19.3431,
+        19.4556,
+        18.4574,
+        16.6215
+      ],
+      "logits": [
+        -2.777678,
+        -1.331674,
+        -1.389425,
+        0.994865
+      ],
+      "probs_synthetic": [
+        0.058542,
+        0.208883,
+        0.1995,
+        0.730048
+      ]
+    },
+    "normalized_feature_misuse_probs": [
+      0.379973,
+      0.391823,
+      0.393904,
+      0.406667
+    ],
+    "max_prob_diff_centercrop_vs_resize": 0.517783
+  },
+  "openai_clip_parity": {
+    "installed": true,
+    "max_feature_abs_diff": 0.007812,
+    "mean_feature_cosine_similarity": 0.999997,
+    "max_prob_abs_diff": 0.003025,
+    "parity_pass": true
+  },
+  "findings": [
+    "UniversalFakeDetect applies nn.Linear(768, 1) to unnormalized CLIP ViT-L/14 image embeddings (L2 norm ~15-25); L2-normalized features distort logit scale.",
+    "UniversalFakeDetect validate.py uses CenterCrop(224) without Resize(224) for >=224px images to preserve high-frequency artifacts, whereas multimodal CLIPProcessor uses Resize(224, BICUBIC) + CenterCrop(224). Keep UFD preprocessing separate from multimodal CLIP preprocessing."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "remote_repo": {
+    "repo_id": "rshaojimmy/DGM4",
+    "pinned_revision": "9efd3f1ca14cb1dac1692cdce0beea6844b968a6",
+    "license": "apache-2.0",
+    "total_bytes": 10726428101,
+    "total_gb": 10.726,
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "size_bytes": 2472,
+        "size_mb": 0.0
+      },
+      {
+        "rfilename": "README.md",
+        "size_bytes": 28,
+        "size_mb": 0.0
+      },
+      {
+        "rfilename": "manipulation/HFGI.zip",
+        "size_bytes": 1432870701,
+        "size_mb": 1432.87
+      },
+      {
+        "rfilename": "manipulation/StyleCLIP.zip",
+        "size_bytes": 1429202710,
+        "size_mb": 1429.2
+      },
+      {
+        "rfilename": "manipulation/infoswap.zip",
+        "size_bytes": 2035798675,
+        "size_mb": 2035.8
+      },
+      {
+        "rfilename": "manipulation/simswap.zip",
+        "size_bytes": 1385353213,
+        "size_mb": 1385.35
+      },
+      {
+        "rfilename": "metadata/test.json",
+        "size_bytes": 36769032,
+        "size_mb": 36.77
+      },
+      {
+        "rfilename": "metadata/train.json",
+        "size_bytes": 144878709,
+        "size_mb": 144.88
+      },
+      {
+        "rfilename": "metadata/val.json",
+        "size_bytes": 15985338,
+        "size_mb": 15.99
+      },
+      {
+        "rfilename": "origin/bbc.zip",
+        "size_bytes": 1374451578,
+        "size_mb": 1374.45
+      },
+      {
+        "rfilename": "origin/guardian.zip",
+        "size_bytes": 1893273813,
+        "size_mb": 1893.27
+      },
+      {
+        "rfilename": "origin/usa_today.zip",
+        "size_bytes": 572095335,
+        "size_mb": 572.1
+      },
+      {
+        "rfilename": "origin/washington_post.zip",
+        "size_bytes": 405746497,
+        "size_mb": 405.75
+      }
+    ]
+  },
+  "metadata_audit": {
+    "splits": {
+      "train": {
+        "num_samples": 208184,
+        "unique_original_ids": 56894,
+        "missing_image": 0,
+        "missing_text": 0,
+        "unexpected_fake_cls": {},
+        "contradictory_bbox_or_text_pos": 0,
+        "categories": {
+          "face_swap": 33704,
+          "orig": 104092,
+          "face_attribute&text_swap": 7004,
+          "face_attribute": 28513,
+          "text_swap": 13788,
+          "face_swap&text_attribute": 3649,
+          "text_attribute": 6009,
+          "face_swap&text_swap": 8317,
+          "face_attribute&text_attribute": 3108
+        },
+        "archives": {
+          "manipulation/infoswap.zip": 30237,
+          "manipulation/simswap.zip": 15433,
+          "origin/washington_post.zip": 15353,
+          "origin/usa_today.zip": 19410,
+          "origin/guardian.zip": 65774,
+          "manipulation/StyleCLIP.zip": 19193,
+          "manipulation/HFGI.zip": 19432,
+          "origin/bbc.zip": 23352
+        }
+      },
+      "val": {
+        "num_samples": 22126,
+        "unique_original_ids": 7975,
+        "missing_image": 0,
+        "missing_text": 0,
+        "unexpected_fake_cls": {},
+        "contradictory_bbox_or_text_pos": 0,
+        "categories": {
+          "orig": 7473,
+          "face_swap": 4788,
+          "text_swap": 1894,
+          "face_attribute": 3999,
+          "face_swap&text_swap": 1163,
+          "text_attribute": 825,
+          "face_attribute&text_swap": 964,
+          "face_swap&text_attribute": 533,
+          "face_attribute&text_attribute": 487
+        },
+        "archives": {
+          "origin/usa_today.zip": 1429,
+          "manipulation/simswap.zip": 2216,
+          "origin/guardian.zip": 5422,
+          "manipulation/StyleCLIP.zip": 2713,
+          "manipulation/infoswap.zip": 4268,
+          "origin/bbc.zip": 1902,
+          "manipulation/HFGI.zip": 2737,
+          "origin/washington_post.zip": 1439
+        }
+      },
+      "test": {
+        "num_samples": 50705,
+        "unique_original_ids": 18360,
+        "missing_image": 0,
+        "missing_text": 0,
+        "unexpected_fake_cls": {},
+        "contradictory_bbox_or_text_pos": 0,
+        "categories": {
+          "orig": 16876,
+          "face_attribute&text_swap": 2529,
+          "face_attribute&text_attribute": 886,
+          "face_swap&text_swap": 2935,
+          "face_swap": 10515,
+          "text_swap": 4952,
+          "face_swap&text_attribute": 1118,
+          "face_attribute": 8921,
+          "text_attribute": 1973
+        },
+        "archives": {
+          "origin/bbc.zip": 4086,
+          "origin/usa_today.zip": 3940,
+          "manipulation/StyleCLIP.zip": 6050,
+          "manipulation/HFGI.zip": 6286,
+          "origin/guardian.zip": 12728,
+          "origin/washington_post.zip": 3047,
+          "manipulation/infoswap.zip": 9700,
+          "manipulation/simswap.zip": 4868
+        }
+      }
+    },
+    "overall_totals": {
+      "total_samples": 281015,
+      "categories": {
+        "face_swap": 49007,
+        "orig": 128441,
+        "face_attribute&text_swap": 10497,
+        "face_attribute": 41433,
+        "text_swap": 20634,
+        "face_swap&text_attribute": 5300,
+        "text_attribute": 8807,
+        "face_swap&text_swap": 12415,
+        "face_attribute&text_attribute": 4481
+      },
+      "archives": {
+        "manipulation/infoswap.zip": 44205,
+        "manipulation/simswap.zip": 22517,
+        "origin/washington_post.zip": 19839,
+        "origin/usa_today.zip": 24779,
+        "origin/guardian.zip": 83924,
+        "manipulation/StyleCLIP.zip": 27956,
+        "manipulation/HFGI.zip": 28455,
+        "origin/bbc.zip": 29340
+      },
+      "official_id_overlaps": {
+        "train_vs_val": 0,
+        "train_vs_test": 0,
+        "val_vs_test": 0
+      },
+      "sample_anomalies": []
+    }
+  },
+  "disk_budget_estimate": {
+    "drive_path": "D:\\VeritasAI\\data\\raw",
+    "current_free_gb": 45.02,
+    "required_gb": 12.03,
+    "projected_free_gb": 32.99,
+    "min_free_after_gb": 10.0,
+    "within_budget": true
+  }
+}

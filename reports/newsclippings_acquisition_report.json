@@ -1,0 +1,132 @@
+{
+  "official_repository": "https://github.com/g-luo/news_clippings",
+  "license_and_terms": "NewsCLIPpings annotations inherit VisualNews dataset terms (academic / non-commercial research use); underlying news imagery remains subject to BBC, The Guardian, USA Today, and The Washington Post copyrights.",
+  "visualnews_download_avoided": true,
+  "local_visualnews_orig_ids_available": 77426,
+  "merged_balanced_only_local_shortfall": {
+    "train": {
+      "official_total": 71072,
+      "local_disjoint_from_dgm4_vct_match": 3233,
+      "local_disjoint_from_dgm4_vct_mismatch": 579,
+      "local_disjoint_from_all_dgm4_match": 2818,
+      "local_disjoint_from_all_dgm4_mismatch": 447
+    },
+    "val": {
+      "official_total": 7024,
+      "local_disjoint_from_dgm4_vct_match": 309,
+      "local_disjoint_from_dgm4_vct_mismatch": 65,
+      "local_disjoint_from_all_dgm4_match": 264,
+      "local_disjoint_from_all_dgm4_mismatch": 54
+    },
+    "test": {
+      "official_total": 7264,
+      "local_disjoint_from_dgm4_vct_match": 295,
+      "local_disjoint_from_dgm4_vct_mismatch": 45,
+      "local_disjoint_from_all_dgm4_match": 260,
+      "local_disjoint_from_all_dgm4_mismatch": 30
+    }
+  },
+  "shortfall_resolution": "Using merged_balanced alone against local DGM4/origin archives yielded only 1,066 strictly DGM4-disjoint balanced pairs (or 1,380 excluding DGM4 eval/cal only), short of the 2,000-3,000 target. Incorporating the remaining official g-luo/news_clippings splits (person_sbert_text_text, scene_resnet_place, semantics_clip_text_image, semantics_clip_text_text) resolved 100% locally via DGM4/origin/*.zip with zero external VisualNews image downloads.",
+  "total_selected_pairs": 2759,
+  "total_unique_extracted_images": 2135,
+  "total_unique_captions": 1389,
+  "partition_distributions": {
+    "train": {
+      "total_pairs": 1469,
+      "unique_images": 1114,
+      "unique_captions": 740,
+      "matched_0": 732,
+      "mismatched_1": 737,
+      "negative_methods": {
+        "person_sbert_text_text": 123,
+        "semantics_clip_text_text": 209,
+        "semantics_clip_text_image": 231,
+        "scene_resnet_place": 174
+      },
+      "outlets": {
+        "visualnews:washington_post": 203,
+        "visualnews:usa_today": 252,
+        "visualnews:guardian": 668,
+        "visualnews:bbc": 346
+      },
+      "manifest_sha256": "f9d53e79ac97a4e4d614a359a27523913f61f1ba52e9ad1431df0234936442db"
+    },
+    "val": {
+      "total_pairs": 446,
+      "unique_images": 320,
+      "unique_captions": 224,
+      "matched_0": 223,
+      "mismatched_1": 223,
+      "negative_methods": {
+        "scene_resnet_place": 22,
+        "semantics_clip_text_image": 105,
+        "person_sbert_text_text": 20,
+        "semantics_clip_text_text": 76
+      },
+      "outlets": {
+        "visualnews:usa_today": 94,
+        "visualnews:guardian": 194,
+        "visualnews:washington_post": 63,
+        "visualnews:bbc": 95
+      },
+      "manifest_sha256": "54d2e124c8d1bc1bfe148f1c2be2ca736b196162c4dd1553890be5d374677f25"
+    },
+    "cal": {
+      "total_pairs": 347,
+      "unique_images": 313,
+      "unique_captions": 175,
+      "matched_0": 174,
+      "mismatched_1": 173,
+      "negative_methods": {
+        "semantics_clip_text_text": 88,
+        "semantics_clip_text_image": 85
+      },
+      "outlets": {
+        "visualnews:usa_today": 52,
+        "visualnews:washington_post": 53,
+        "visualnews:guardian": 158,
+        "visualnews:bbc": 84
+      },
+      "manifest_sha256": "bc46250361361ac899e2ab6989b9a7b388eb01e36738bc8b126f17d234c66023"
+    },
+    "test": {
+      "total_pairs": 497,
+      "unique_images": 388,
+      "unique_captions": 250,
+      "matched_0": 248,
+      "mismatched_1": 249,
+      "negative_methods": {
+        "semantics_clip_text_image": 124,
+        "semantics_clip_text_text": 102,
+        "person_sbert_text_text": 10,
+        "scene_resnet_place": 13
+      },
+      "outlets": {
+        "visualnews:guardian": 176,
+        "visualnews:bbc": 154,
+        "visualnews:washington_post": 72,
+        "visualnews:usa_today": 95
+      },
+      "manifest_sha256": "62dbe73d7341fb15008633487401b5ec9a0be3f204df3137e11eac56ac612a12"
+    }
+  },
+  "contrasting_pairs_retained": {
+    "train": {
+      "same_caption_contrasting_groups": 729,
+      "same_image_contrasting_groups": 302
+    },
+    "val": {
+      "same_caption_contrasting_groups": 222,
+      "same_image_contrasting_groups": 104
+    },
+    "cal": {
+      "same_caption_contrasting_groups": 172,
+      "same_image_contrasting_groups": 28
+    },
+    "test": {
+      "same_caption_contrasting_groups": 247,
+      "same_image_contrasting_groups": 88
+    }
+  },
+  "disk_free_after_gb": 31.67
+}

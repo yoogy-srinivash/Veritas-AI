@@ -1,0 +1,4 @@
+split,num_samples,unique_content_groups,unique_original_image_ids,pristine_count,manipulated_count,visual_manip_count,textual_manip_count,unknown_origin_count,unknown_consistency_count
+train,10450,10036,10273,5228,5222,3920,3911,3920,10450
+val,2250,2191,2250,759,1491,1214,597,1214,2250
+test,2246,2187,2246,747,1499,1194,636,1194,2246
